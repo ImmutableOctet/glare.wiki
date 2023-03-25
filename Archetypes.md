@@ -29,7 +29,7 @@ With that in mind, however, imports are the first elements processed in an arche
 
 Although archetypes are generally JSON files, the `.json` suffix should be avoided when specifying archetypes by name.
 
-Import declarations may be performed using `string` or `array` syntax. e.g.
+**Import declarations may be performed using `string` or `array` syntax. e.g.**
 
 ```
 "import": "some_archetype_name"
