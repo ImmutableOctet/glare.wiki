@@ -22,7 +22,7 @@ See also: [[Hashing and Identifiers]]
 
 ## Construction Syntax
 
-Objects of varying types may be deserialized from JSON format using several interfaces within the engine, e.g. `engine::load`, `engine::MetaTypeDescriptor`, `engine::EntityFactory`, etc.
+Objects of varying types may be deserialized from JSON or string format using several interfaces within the engine, e.g. `engine::load`, `engine::MetaTypeDescriptor`, `engine::EntityFactory`, etc.
 
 To maximize flexibility and maintain consistency between engine features, several syntax options are available to serve this function.
 
