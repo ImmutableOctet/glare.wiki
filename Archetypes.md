@@ -6,7 +6,7 @@
 
 ## Summary
 
-Archetypes provide a means of describing an entity's structural blueprint through composition.
+Archetypes provide a means of describing an entity's structural blueprint through [composition](https://en.wikipedia.org/wiki/Composition_over_inheritance).
 
 That is,
 * what components the entity has,
