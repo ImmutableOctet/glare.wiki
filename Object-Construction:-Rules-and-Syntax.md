@@ -38,10 +38,22 @@ However, there are many cases where construction or in-place modification of a t
 
 ### String values
 
-String values may be contextually treated as evaluable expressions. This allows for **indirection**, as the user is able to reference established values from other contexts, such as calling functions exposed by the public API, referencing the members of other objects, etc. e.g. When describing a type within an [[archetype|Archetypes]], you're allowed to reference the public values found in other components.
+String values may be contextually treated as evaluable expressions. This allows for **indirection**, as the user is allowed to reference established values from other contexts, such as by calling functions exposed by the public API, or referencing the members of other objects. e.g. When describing a type within an [[archetype|Archetypes]], you're allowed to reference the public values found in other components.
 
-> NOTE: Cyclical dependencies may produce unintended side effects. In most cases, evaluation is performed linearly in the order of declaration.
+> NOTE: \
+Cyclical dependencies may produce unintended side effects. In most cases, evaluation is performed linearly in the order of declaration.
+
+String values may also be implicitly or explicitly converted to a type using `:` cast or construction `()` syntax.
+
+To avoid implicit evaluation of string values, double quotes (**\\"**) may be used to declare a string literal. In the case of JSON formatted strings, these quotes must be escaped using the \\ character.
+
+e.g.
+> \\\"My String Value\\\"
+
+_This syntax is not necessary for standalone [[EntityScript|EntityScript]] files._
 
 ### Comma-Separated Values
+
+Similar to string values
 
 ### Container support
