@@ -41,8 +41,11 @@ Although archetypes are generally JSON files, the `.json` suffix should be avoid
 "import": ["first_archetype", "second_archetype"]
 ```
 
-> NOTE: Cyclic imports may produce undefined behavior. Be sure to only ever establish one-way relationships between archetypes. \
-(e.g. Assuming archetype `A` imports archetype `B`, which in turn imports archetype `C`, `C` shall never import `A` or `B`, and `B` shall never import `A`)
+> NOTE: \
+Cyclic imports may produce undefined behavior. Be sure to only ever establish one-way relationships between archetypes. \
+\
+e.g. Assuming archetype `A` imports archetype `B`, which in turn imports archetype `C`, \
+**`C` shall never import `A` or `B`, and `B` shall never import `A`**
 
 ### Components
 
