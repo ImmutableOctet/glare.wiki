@@ -41,6 +41,9 @@ Although archetypes are generally JSON files, the `.json` suffix should be avoid
 "import": ["first_archetype", "second_archetype"]
 ```
 
+> NOTE: Cyclic imports may produce undefined behavior. Be sure to only ever establish one-way relationships between archetypes.
+> (e.g. Assuming archetype `A` imports archetype `B`, which in turn imports archetype `C`, `C` shall never import `A` or `B`, and `B` shall never import `A`)
+
 ### Components
 
 A component is a reflected data type used to attach a particular property, behavior, or other attribute to an entity. Components commonly have the `Component` suffix, which under default configuration of the engine may be omitted by using `lower_snake_case` syntax. e.g. uses of `NameComponent` can be replace with `name`, `CollisionComponent` with `collision`, etc.
