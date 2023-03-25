@@ -11,31 +11,31 @@ See also: [[EntityScript]]
 
 Data types, including their functions, members, properties, etc. are usable at runtime through the [reflection system](https://github.com/skypjack/entt/blob/master/docs/md/meta.md).
 
-All types are backed by a concrete, _statically defined_ type in the C++ language, meaning the underlying definition must exist in a _single_ loaded binary, and shall be ABI-compatible with all modules attached to the engine. i.e. mixing type definitions between binaries may have unintended side effects.
+All types are backed by a concrete, _statically defined_ type in the C++ language, meaning the underlying definition must exist in a _single_ loaded binary, and shall be ABI-compatible with all modules attached to the engine. Similarly, a loaded module is responsible for exposing its own public API. Extending the API (i.e. type definitions) of another module may have unintended runtime characteristics and should be avoided if at all possible.
 
-Similarly, a loaded module is responsible for exposing its own public API. Extending the API (i.e. type definition) of another module may have unintended runtime characteristics and should be avoided if at all possible.
+<sup>_Mixing type definitions between binaries may have unintended side effects._</sup>
 
 ### Names
 
-Standard convention for type names (excluding primitives), is to use CamelCase, although some types, such as [[Components]] allow for aliasing via more natural snake_case syntax. All type names under the `engine` namespace are reserved by the engine itself, and are usable through top-level (unqualified) scope. e.g. `engine::NameComponent` is made available as the `NameComponent` identifier. Name conflicts between modules should be avoided ([see above](#Types)).
+Standard convention for type names, with the exception of primitives, is to use CamelCase.
 
-See also: [[Hashing and Identifiers]]
+Some types, such as [[Components]], allow for context-specific aliasing via more natural snake_case syntax. These aliases are not exposed under EnTT's `meta` system, but are usable in most evaluation scenarios.
+
+All type names under the `engine` namespace are reserved by the engine itself, and are usable through top-level (unqualified) scope. e.g. `engine::NameComponent` is made available as the `NameComponent` identifier. Name conflicts between modules should be avoided ([see above](#Types)).
+
+See also: [[Hashing and Identifiers]], [[EntityScript]]
+
+
+***
+
 
 ## Construction Syntax
 
-Objects of varying types may be deserialized from JSON or string format using several interfaces within the engine, e.g. `engine::load`, `engine::MetaTypeDescriptor`, `engine::EntityFactory`, etc.
-
-To maximize flexibility and maintain consistency between engine features, several syntax options are available to serve this function.
+Objects of varying types may be deserialized from JSON or string format using several interfaces within the engine, e.g. `engine::load`, `MetaTypeDescriptor`, `EntityFactory`, etc. To maximize flexibility and maintain consistency between engine features, several syntax options are available to serve this function.
 
 ### JSON Object Syntax
 
 ### JSON Array Syntax
-
-### Runtime Object Construction & Modification
-
-Generally speaking, actual object construction is a deferred step, such as is the case with [[Components]], found in [[Archetypes]]. This is an intrinsic feature of the engine and is quite useful when the user intends to build several object instances from the same description.
-
-However, there are many cases where construction or in-place modification of a type is performed immediately after the processing and parsing phases. e.g. in the case of `engine::load`, construction or modification is performed right away.
 
 ### String values
 
@@ -60,3 +60,11 @@ _This syntax is not necessary for standalone [[EntityScript|EntityScript]] files
 In the case of a known or inferred type, comma separated values may be used 
 
 ### Container support
+
+...
+
+## Runtime Object Construction & Modification
+
+Generally speaking, actual object construction is a deferred step, such as is the case with [[Components]], found in [[Archetypes]]. This is an intrinsic feature of the engine and is quite useful when the user intends to build several object instances from the same description.
+
+However, there are many cases where construction or in-place modification of a type is performed immediately after the processing and parsing phases. e.g. in the case of `engine::load`, construction or modification is performed right away.
