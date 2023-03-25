@@ -12,7 +12,7 @@ Data types, including their functions, members, properties, etc. are usable at r
 
 ### Names
 
-Standard convention for type names (excluding primitives), is to use CamelCase, although some types, such as [Components](/Components) allow for aliasing via more natural snake_case alternatives.
+Standard convention for type names (excluding primitives), is to use CamelCase, although some types, such as [[Components]] allow for aliasing via more natural snake_case alternatives.
 
 
 ### Reflection
