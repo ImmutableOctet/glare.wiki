@@ -16,7 +16,7 @@ That is, a document declaring
 * what logic runs concurrently or conditionally with that entity,
 * etc.
 
-A good way to view archetypes is as a means of describing a particular piece of data or logic that can be attached to an entity _arbitrarily_. Archetypes can generally be considered standalone structural elements that are meant to be extended and reconfigured by the user, however, they can also be utilized to provide concrete behaviors, such as [`states`](#states), or as a side-effect of attaching a [component](#components).
+A good way to view archetypes is; a means of describing a particular piece of data or logic that can be attached to an entity _arbitrarily_. Archetypes can generally be considered standalone structural elements that are meant to be extended and reconfigured by the user, however, they can also be utilized to provide concrete behaviors, such as [`states`](#states), or as a side-effect of attaching a [component](#components).
 
 Archetypes and their contents are used to build a [factory](https://en.wikipedia.org/wiki/Factory_\(object-oriented_programming\)) data structure, used to instantiate multiple instances of a particular entity type.
 
