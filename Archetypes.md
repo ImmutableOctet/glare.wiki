@@ -2,22 +2,42 @@
 
 ## Table of Contents
 
-* [import](#import)
+* [imports](#imports)
 
 ## Summary
 
-Archetypes provide a means of describing an entity's structural blueprint through [composition](https://en.wikipedia.org/wiki/Composition_over_inheritance).
+Archetypes provide a means of describing an entity's _structural blueprint_ through [composition](https://en.wikipedia.org/wiki/Composition_over_inheritance).
 
-That is,
+That is, a document declaring
 * what components the entity has,
 * what states it can enter,
 * what children it has,
-* what logic runs concurrently with that entity,
+* what logic runs concurrently or conditionally with that entity,
 * etc.
 
-### import
+A good way to view archetypes is a means of describing a particular piece of data or logic that can be attached to an entity _arbitrarily_. Archetypes can generally be considered standalone structural elements that are meant to be extended and reconfigured by the user, however, they can also be utilized to provide concrete behaviors, such as [`states`](#states), or as a side-effect of attaching a [component](#components).
+
+Archetypes and their contents are used to build a [factory](https://en.wikipedia.org/wiki/Factory_\(object-oriented_programming\)) data structure, used to instantiate multiple instances of a particular entity type.
+
+### imports
+
 Imports allow the user to specify the name of another **archetype** to be merged in-place into the current entity, allowing for straight-forward composition.
+
+Imports are processed first-to-last, meaning the latest import always takes precedence in the case of a conflict. e.g. if two archetypes contain definitions for the same component, the component definition from the archetype imported last will be used.
+
+With that in mind, however, imports are the first elements processed in an archetype. This means that if the archetype performing the import, for example, overrides the definition of a component, that archetype's definition will take precedence over its imported definitions.
+
+Although archetypes are generally JSON files, the `.json` suffix should be avoided when specifying archetypes by name.
+
+Import declarations may be performed using `string` or `array` syntax. e.g.
 
 ```
 "import": "some_archetype_name"
 ```
+```
+"imports": ["first_archetype", "second_archetype"]
+```
+
+### states
+
+...
