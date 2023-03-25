@@ -57,7 +57,7 @@ _This syntax is not necessary for standalone [[EntityScript|EntityScript]] files
 
 ### Comma-Separated Values
 
-In the case of a known or inferred type, comma separated values may be used 
+In the case of a known or _inferred_ type, comma separated values may be used as sequential input, similar to [JSON Array Syntax](#JSON Array Syntax). Each separated element of the string is treated as an evaluable [string value](#String values), without an implied type. Implicit type conversion may be performed during the [runtime construction phase](#Runtime Object Construction & Modification) in an attempt to coerce the inputs.
 
 ### Container support
 
