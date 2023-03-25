@@ -10,6 +10,10 @@ This page defines an overview of how this is performed, and what to expect in te
 
 Data types, including their functions, members, properties, etc. are usable at runtime through the [reflection system](https://github.com/skypjack/entt/blob/master/docs/md/meta.md). All types are backed by a concrete, _statically defined_ type in the C++ language, meaning the underlying definition must exist in a loaded binary, and shall be ABI-compatible with all modules attached to the engine. i.e. mixing type definitions between binaries may have unintended side effects.
 
+### Names
+
+Standard convention for type names (excluding primitives), is to use CamelCase, although some types, such as [Components](/Components) allow for aliasing via more natural snake_case alternatives.
+
 
 ### Reflection
 
