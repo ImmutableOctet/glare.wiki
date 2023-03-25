@@ -5,6 +5,7 @@
 Glare Engine utilizes a set of generalized rules for processing and instantiating objects from serial data (e.g. JSON).
 This page defines an overview of how this is performed, and what to expect in terms of side-effects or common practices.
 
+See also: [[EntityScript]]
 
 ### Types
 
@@ -45,15 +46,17 @@ Cyclical dependencies may produce unintended side effects. In most cases, evalua
 
 String values may also be implicitly or explicitly converted to a type using `:` cast or construction `()` syntax.
 
-To avoid implicit evaluation of string values, double quotes `"` may be used to declare a string literal. In the case of JSON formatted strings, these quotes must be escaped using the \\ character.
+To avoid implicit evaluation of string values, double quotes `"` may be used to declare a string literal. In the case of JSON formatted strings, these quotes must be escaped using the `\` character.
 
-e.g.
+Example:
 > \\\"My String Value\\\"
+
+<sup>NOTE: Single quotes `'` are not currently supported.</sup>
 
 _This syntax is not necessary for standalone [[EntityScript|EntityScript]] files._
 
 ### Comma-Separated Values
 
-Similar to string values
+In the case of a known or inferred type, comma separated values may be used 
 
 ### Container support
