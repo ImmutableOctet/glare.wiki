@@ -20,6 +20,21 @@ Standard convention for type names (excluding primitives), is to use CamelCase, 
 
 See also: [[Hashing and Identifiers]]
 
-### JSON Construction Syntax
+## JSON Construction Syntax
 
-...
+Objects of varying types may be deserialized from JSON format using several interfaces within the engine, e.g. `engine::load`, `engine::MetaTypeDescriptor`, `engine::EntityFactory`, etc. To maximize flexibility and maintain consistency between engine features, several syntax options are available to serve this function.
+
+### Type Construction Syntax
+
+
+
+### Runtime Object Construction
+
+Generally speaking, actual object construction is a deferred step, such as is the case with [[Components]], found in [[Archetypes]]. This is an intrinsic feature of the engine and is quite useful when the user intends to build several object instances from the same description.
+
+However, there are many cases where construction or in-place modification of a type is performed immediately after the processing and parsing phases. e.g. in the case of `engine::load`, construction or modification is performed right away.
+
+
+### Object Modification
+
+### Container support
