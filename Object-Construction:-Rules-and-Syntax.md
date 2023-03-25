@@ -70,3 +70,8 @@ In the case of a known or _inferred_ type, comma separated values may be used as
 Generally speaking, actual object construction is a deferred step, such as is the case with [[Components]], found in [[Archetypes]]. This is an intrinsic feature of the engine and is quite useful when the user intends to build several object instances from the same description.
 
 However, there are many cases where construction or in-place modification of a type is performed immediately after the processing and parsing phases. e.g. in the case of `engine::load`, construction or modification is performed right away.
+
+> NOTE: \
+The context, configuration and intended side effects of runtime construction are controlled by the system responsible for the instantiation. This means that although a general overview of available construction methods can be provided here, which steps are taken rests largely on the particular application.
+
+In most cases, runtime construction is first attempted as-is, using the _reflected_ constructors for the encoded type. Values and expressions, stored during the [initial parsing and processing phases](#Construction Syntax), are evaluated as input.
