@@ -14,8 +14,6 @@ Data types, including their functions, members, properties, etc. are usable at r
 
 Standard convention for type names (excluding primitives), is to use CamelCase, although some types, such as [[Components]] allow for aliasing via more natural snake_case syntax. All type names under the `engine` namespace are reserved by the engine itself, and are usable through top-level (i.e. unqualified) scope. e.g. `engine::NameComponent` is made available as the `NameComponent` identifier.
 
-See also: [[Hashing]]
-
 ### Reflection
 
 
