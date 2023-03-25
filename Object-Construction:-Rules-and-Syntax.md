@@ -40,6 +40,8 @@ However, there are many cases where construction or in-place modification of a t
 
 String values may be contextually treated as evaluable expressions. This allows for **indirection**, as the user is able to reference established values from other contexts, such as calling functions exposed by the public API, referencing the members of other objects, etc. e.g. When describing a type within an [[archetype|Archetypes]], you're allowed to reference the public values found in other components.
 
+> NOTE: Cyclical dependencies may produce unintended side effects. In most cases, evaluation is performed linearly in the order of declaration.
+
 ### Comma-Separated Values
 
 ### Container support
