@@ -31,11 +31,25 @@ See also: [[Hashing and Identifiers]], [[EntityScript]]
 
 ## Construction Syntax
 
-Objects of varying types may be deserialized from JSON or string format using several interfaces within the engine, e.g. `engine::load`, `MetaTypeDescriptor`, `EntityFactory`, etc. To maximize flexibility and maintain consistency between engine features, several syntax options are available to serve this function.
+Objects of varying types may be deserialized from JSON or string format using several interfaces within the engine. e.g. `engine::load`, `MetaTypeDescriptor`, `EntityFactory`, etc. To maximize flexibility and maintain consistency between engine features, several syntax options are available to serve this function.
 
 ### JSON Object Syntax
 
+JSON objects allow for detailed specification of type instances. The element's `key` is used as the identifier of the targeted data-member, but may also optionally specify the implied type to be used in the construction of the element's `value`.
+
+The syntax for a `key` is `"member_name[:explicit_type]": ...`.
+
+Element `value`s are handled recursively as any other JSON value, with the type either being explicitly provided as part of the `key`, or inferred from the data-member identified by the `key`. (see above)
+
 ### JSON Array Syntax
+
+JSON arrays are processed as an unnamed sequential input, where each element will either adopt no name, or the member-name associated with the array-index, if applicable. The indexed member-names are resolved using EnTT's data-member enumeration functionality.
+
+Primitive array values are stored/converted to their appropriate native type, with the exception of string values, which follow [the same evaluation rules listed below](#String-Values).
+
+Array values are handled recursively for each applicable data-member, according to their index.
+
+Object values follow the standard [JSON Object Syntax](#JSON-Object-Syntax).
 
 ### String Values
 
@@ -74,4 +88,6 @@ However, there are many cases where construction or in-place modification of a t
 > NOTE: \
 The context, configuration and intended side effects of runtime construction are controlled by the system responsible for the instantiation. This means that although a general overview of available construction methods can be provided here, which steps are taken rests largely on the particular application.
 
-In most cases, runtime construction is first attempted as-is, using the _reflected_ constructors for the encoded type. Values and expressions, stored during the [initial parsing and processing phases](#Construction-Syntax), are evaluated as input.
+In most cases, runtime construction is first attempted as-is, using the _reflected_ constructors for the encoded type. Values and expressions, stored during the [initial parsing and processing phases](#Construction-Syntax), are evaluated as input. If exact construction cannot be performed, default construction, followed optionally by data-member assignment is attempted. Similar evaluation rules are followed when performing assignment of individual data-members.
+
+Members' names (identifiers) are established either through directly provided strings, as is in the case of [JSON Object Syntax](#JSON-Object-Syntax), or through sequential (i.e. index-based) lookup, based on EnTT's member-enumeration functionality.
