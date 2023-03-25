@@ -35,7 +35,7 @@ Import declarations may be performed using `string` or `array` syntax. e.g.
 "import": "some_archetype_name"
 ```
 ```
-"imports": ["first_archetype", "second_archetype"]
+"import": ["first_archetype", "second_archetype"]
 ```
 
 ### states
