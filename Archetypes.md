@@ -2,8 +2,8 @@
 
 ## Table of Contents
 
-* [imports](#imports)
-* [states](#states)
+* [Imports](#Imports)
+* [States](#States)
 
 ## Summary
 
@@ -20,7 +20,7 @@ A good way to view archetypes is a means of describing a particular piece of dat
 
 Archetypes and their contents are used to build a [factory](https://en.wikipedia.org/wiki/Factory_\(object-oriented_programming\)) data structure, used to instantiate multiple instances of a particular entity type.
 
-### imports
+### Imports
 
 Imports allow the user to specify the name of another **archetype** to be merged in-place into the current entity, allowing for straight-forward composition.
 
@@ -39,6 +39,6 @@ Although archetypes are generally JSON files, the `.json` suffix should be avoid
 "import": ["first_archetype", "second_archetype"]
 ```
 
-### states
+### States
 
 ...
