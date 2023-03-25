@@ -45,7 +45,7 @@ Cyclical dependencies may produce unintended side effects. In most cases, evalua
 
 String values may also be implicitly or explicitly converted to a type using `:` cast or construction `()` syntax.
 
-To avoid implicit evaluation of string values, double quotes `\"` may be used to declare a string literal. In the case of JSON formatted strings, these quotes must be escaped using the \\ character.
+To avoid implicit evaluation of string values, double quotes `"` may be used to declare a string literal. In the case of JSON formatted strings, these quotes must be escaped using the \\ character.
 
 e.g.
 > \\\"My String Value\\\"
