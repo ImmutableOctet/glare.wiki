@@ -90,4 +90,6 @@ The context, configuration and intended side effects of runtime construction are
 
 In most cases, runtime construction is first attempted as-is, using the _reflected_ constructors for the encoded type. Values and expressions, stored during the [initial parsing and processing phases](#Construction-Syntax), are evaluated as input. If exact construction cannot be performed, default construction, followed optionally by data-member assignment is attempted. Similar evaluation rules are followed when performing assignment of individual data-members.
 
-Members' names (identifiers) are established either through directly provided strings, as is in the case of [JSON Object Syntax](#JSON-Object-Syntax), or through sequential (i.e. index-based) lookup, based on EnTT's member-enumeration functionality.
+Members' names (identifiers) are established either through directly provided strings, as is the case of [JSON Object Syntax](#JSON-Object-Syntax), or through sequential (i.e. index-based) lookup, based on EnTT's member-enumeration functionality.
+
+In the case of objects constructed from other objects of the same type, an explicit _fallback_ is provided that uses EnTT's copy-construction functionality for `entt::meta_any` (`engine::MetaAny`).
