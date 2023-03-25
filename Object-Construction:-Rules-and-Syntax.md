@@ -41,7 +41,7 @@ Objects of varying types may be deserialized from JSON or string format using se
 
 String values may be contextually treated as evaluable expressions.
 
-This allows for **indirection**, as the user is allowed to reference established values from other contexts, such as by calling functions exposed by the public API, or referencing the members of other objects. e.g. When describing a type within an [[archetype|Archetypes]], you're allowed to reference the public values found in other components.
+This allows for **indirection**, as the user is allowed to reference established values from other contexts, such as by calling functions exposed by the public API, or referencing the members of other objects. For example, when describing a component within an [[archetype|Archetypes]], you're allowed to reference the public values found in other components.
 
 > NOTE: \
 Cyclical dependencies may produce unintended side effects. In most cases, evaluation is performed linearly in the order of declaration.
@@ -59,7 +59,7 @@ _This syntax is not necessary for standalone [[EntityScript|EntityScript]] files
 
 ### Comma-Separated Values
 
-In the case of a known or _inferred_ type, comma separated values may be used as sequential input, similar to [JSON Array Syntax](#JSON Array Syntax). Each separated element of the string is treated as an evaluable [string value](#String values), without an implied type. Implicit type conversion may be performed during the [runtime construction phase](#Runtime Object Construction & Modification) in an attempt to coerce the inputs.
+In the case of a known or _inferred_ type, comma separated values may be used as sequential input, similar to [JSON Array Syntax](#JSON\ Array\ Syntax). Each separated element of the string is treated as an evaluable [string value](#String values), without an implied type. Implicit type conversion may be performed during the [runtime construction phase](#Runtime Object Construction & Modification) in an attempt to coerce the inputs.
 
 ### Container support
 
