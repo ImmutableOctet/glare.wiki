@@ -38,7 +38,7 @@ However, there are many cases where construction or in-place modification of a t
 
 ### String values
 
-String values may be contextually treated as evaluable expressions. This allows for **indirection**, as the user is able to reference established values from other contexts, such as calling functions exposed by the public API, referencing the members of other objects (e.g. other components in an [[archetype]]), etc.
+String values may be contextually treated as evaluable expressions. This allows for **indirection**, as the user is able to reference established values from other contexts, such as calling functions exposed by the public API, referencing the members of other objects (e.g. other components in an [[archetype|Archetypes]]), etc.
 
 ### Comma-Separated Values
 
