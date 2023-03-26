@@ -37,9 +37,17 @@ Objects of varying types may be deserialized from JSON or string format using se
 
 JSON objects allow for detailed specification of type instances. The element's `key` is used as the identifier of the targeted data-member, but may also optionally specify the implied type to be used in the construction of the element's `value`.
 
-The syntax for a `key` is `"member_name[:explicit_type]": ...`.
+The syntax for a `key` is `"member_name_[:explicit_type]_": ...`.
 
 Element `value`s are handled recursively as any other JSON value, with the type either being explicitly provided as part of the `key`, or inferred from the data-member identified by the `key`. (see above)
+
+In the case of `engine::load`, non-string and non-identifier based keys are allowed. The format for these keys is similar to standard object syntax, but the `member_name` input may by declared as a parentheses-enclosed `()` expression or function call.
+
+Examples:
+> **my_function_call()**[:intended_value_type] \
+> **(** some_value_a + some_value_b * my_func(some_value_c) **)**[:intended_value_type]
+
+<sup>Any expression more advanced than a function call shall be enclosed in parentheses.</sup>
 
 ### JSON Array Syntax
 
