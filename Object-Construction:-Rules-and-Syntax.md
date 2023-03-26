@@ -37,7 +37,7 @@ Objects of varying types may be deserialized from JSON or string format using se
 
 JSON objects allow for detailed specification of type instances. The element's `key` is used as the identifier of the targeted data-member, but may also optionally specify the implied type to be used in the construction of the element's `value`.
 
-The syntax for a `key` is `"member_name_[:explicit_type]_": ...`.
+The syntax for a `key` is `"member_name[:explicit_type]": ...`.
 
 Element `value`s are handled recursively as any other JSON value, with the type either being explicitly provided as part of the `key`, or inferred from the data-member identified by the `key`. (see above)
 
