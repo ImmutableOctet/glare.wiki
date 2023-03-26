@@ -41,7 +41,7 @@ The syntax for a `key` is `"member_name_[:explicit_type]_": ...`.
 
 Element `value`s are handled recursively as any other JSON value, with the type either being explicitly provided as part of the `key`, or inferred from the data-member identified by the `key`. (see above)
 
-In the case of `engine::load`, non-string and non-identifier based keys are allowed. The format for these keys is similar to standard object syntax, but the `member_name` input may by declared as a parentheses-enclosed `()` expression or function call.
+In the case of `engine::load`, non-string and non-identifier based keys are also allowed. The format for these keys is similar to standard object syntax, but the `member_name` input may be declared as a parentheses-enclosed `()` expression or function call.
 
 Examples:
 > **my_function_call()**[:intended_value_type] \
