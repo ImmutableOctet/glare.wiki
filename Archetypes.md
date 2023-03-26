@@ -53,8 +53,7 @@ A component is a reflected data type used to attach a particular property, behav
 
 Components can range from simplistic [POD](https://en.wikipedia.org/wiki/Passive_data_structure)-like data structures to fully featured classes, but are commonly kept as simple as possible to allow for ease-of-use in composition.
 
-Components utilize the same general-purpose object construction rules used throughout the engine.
-
+Components utilize the same general-purpose [[object construction rules|Object Construction: Rules and Syntax]] used throughout the engine.
 ### States
 
 ...
