@@ -6,6 +6,8 @@ EntityScript is a largely declarative scripting language, intended to provide a 
 
 ## General Syntax
 
+### Object Construction
+
 ## Variables
 
 ## Commands
