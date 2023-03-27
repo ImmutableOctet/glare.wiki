@@ -41,7 +41,7 @@ The syntax for a `key` is `"member_name[:explicit_type]": ...`.
 
 Element `value`s are handled recursively as any other JSON value, with the type either being explicitly provided as part of the `key`, or inferred from the data-member identified by the `key`. (see above)
 
-Non-string and non-identifier based keys are also allowed. The format for these keys is similar to standard object syntax, but the `member_name` input may be declared as a parentheses-enclosed `()` expression, or function call. These keys will be evaluated and/or converted immediately in most scenarios.
+Non-string and non-identifier based keys are also allowed. The format for these keys is similar to [[standard object syntax|EntityScript#object-construction]], but the `member_name` input may be declared as a parentheses-enclosed `()` expression, or function call. These keys will be evaluated and/or converted immediately in most scenarios.
 
 Examples:
 > **my_function_call()**[:intended_value_type] \
@@ -68,7 +68,7 @@ This allows for **indirection**, as the user is allowed to reference established
 > NOTE: \
 Cyclical dependencies may produce unintended side effects. In most cases, evaluation is performed linearly in the order of declaration.
 
-String values may also be implicitly or explicitly converted to a type using `:` cast or construction `()` syntax.
+String values may also be implicitly or explicitly converted to a type using `:` cast or [[construction|EntityScript#object-construction]] `()` syntax.
 
 To avoid implicit evaluation of string values, double quotes `"` may be used to declare a string literal. In the case of JSON formatted strings, these quotes must be escaped using the `\` character.
 
