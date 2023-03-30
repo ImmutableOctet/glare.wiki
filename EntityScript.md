@@ -6,7 +6,15 @@ EntityScript is largely a _declarative_ scripting language, intended to provide 
 
 ## General Syntax
 
+### Built-in instructions
+
+-- Overview of how instructions work.
+
+For a full list of built-in instructions, [see below](#List-of-Instructions).
+
 ### Object Construction
+
+### Component Assignment
 
 ## Variables
 
