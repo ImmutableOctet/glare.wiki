@@ -18,8 +18,6 @@ For a full list of built-in instructions, [see below](#List-of-Instructions).
 
 ### Entity References
 
-### 
-
 ## Variables
 
 ## Commands
