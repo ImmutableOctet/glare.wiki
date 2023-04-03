@@ -31,7 +31,12 @@ _If the `threads` field is an **array**, each element is enumerated and processe
 		"print(\"Hello from an anonymous thread\")"
 	],
 	
-	"path/to/my_other_anonymous_thread"
+	"path/to/my_other_anonymous_thread",
+	
+	[
+		"name(\"named_thread\")",
+		"print(\"Hello from named_thread\")"
+	]
 ]
 ```
 
