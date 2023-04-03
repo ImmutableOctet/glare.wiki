@@ -57,7 +57,9 @@ Components utilize the same general-purpose [[object construction rules|Object C
 
 ### States
 
-A state is a configuration of an entity that can be activated on demand. States are a combination of logic (event-triggers, threads, etc.) and data (components, thread-variables).
+A state is a configuration of an entity that can be activated on demand.
+
+States are a combination of logic (event-triggers, threads, etc.) and data (components, thread-variables).
 
 States are inherently self-contained, although side effects from entering a state may be exposed by the implementation. For example, a state can opt to change a component in such a way that the modifications are persistent between state changes. Likewise, states also have the ability to alter [['global' variables|EntityScript#variables]] that in turn may impact the behavior of other states and routines. Developers utilizing states should take into consideration the possible side effects of a state before switching to it.
 
