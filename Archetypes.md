@@ -109,7 +109,41 @@ By default, an entity is 'stateless' -- that is to say, unless explicitly set us
 
 This can be useful, as we can make the assumption that an entity is in a 'dormant' or 'unactivated' state, until an initial state-change operation takes place. While in this dormant state, all other configurations of the archetype are applied, as if the entity had no state definitions at all.
 
-States can be defined as elements of a top-level **`states`** field of the **archetype**.
+States can be defined as elements of a top-level **`states`** field of the **archetype**. This `states` field may be an **object**, **array**, or **string**.
+
+If the `states` field is an **object**, each entry's key is treated as the name of the state, whereas the entry's value is treated as an embedded JSON object containing the state definition:
+```json
+"states":
+{
+	"my_state":
+	{
+		"add": ["MotionComponent"]
+	}
+}
+```
+
+If the `states` field is an **array**, each element will be enumerated, where **string** values will be treated as state `import` paths, and **object** values will be treated as embedded state definitions. In the case of embedded object values, the object's `name` field may be used to explicitly define the state's name.
+
+```json
+"states":
+[
+	"path/to/my_state",
+	
+	{
+		"name": "other_state_name",
+		
+		"add":
+		{
+			"NameComponent": "Some Name"
+		}
+	}
+]
+```
+
+If the `states` field is a **string**, the value will be used as an `import` path to the desired definition.
+```json
+"states": "path/to/my_state"
+```
 
 _Alternative keys allowed: `state`_
 
