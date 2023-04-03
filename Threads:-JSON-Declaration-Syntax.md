@@ -54,7 +54,7 @@ _If the `threads` field is a **string**, the value is used directly as the [cont
 A thread's content may be supplied as either an **[array](#array-syntax)**, **[string](#string-syntax)**, or **[object](#object-syntax)**.
 
 ### Array Syntax:
-If the thread's content is a an **array**, each element will be treated as an [[instruction|EntityScript#instructions]]. In most cases, these will be string values presenting lines of [[Entity Script|EntityScript]] source code, although both nested **array** and **object** syntax is also supported.
+If the thread's content is an **array**, each element will be treated as an [[instruction|EntityScript#instructions]]. In most cases, these will be string values presenting lines of [[Entity Script|EntityScript]] source code, although both nested **array** and **object** syntax is also supported.
 
 _Example of **string** elements:_
 ```json
