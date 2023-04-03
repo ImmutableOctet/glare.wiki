@@ -53,9 +53,42 @@ A **[[component|Components]]** is a (reflected) data type used to attach a parti
 
 Components can be initialized using the same general-purpose [[object construction rules|Object Construction: Rules and Syntax]] used throughout the engine.
 
-Example:
+An entry for a component can either appear at top-level within the **archetype** object itself, or as an entry in an explicit `components` field of the **archetype** object.
+
+Example using components as top-level members of an archetype:
+```json
+"CollisionComponent":
+{
+	"shape:CollisionShapeDescription":
+	{
+		"primitive": "CollisionShapePrimitive::Capsule",
+		
+		"radius": 1.5,
+		"height": 6.25
+	}
+}
 ```
 
+For the explicit `components` field, the type may itself either be an array, object or string.
+
+If the type is an object, each key corresponds to the name of a component, whereas the value follows standard [[object construction syntax|Object Construction: Rules and Syntax]].
+
+Example using dedicated `components` field as an object:
+```json
+"components":
+{
+	"AlignmentComponent" : "child(player_model)"
+}
+```
+
+If the type is an array, each element is treated as the name of the component, and the component itself will be default constructed, if applicable.
+```json
+"components": ["TransformComponent"]
+```
+
+If the type is a string, the value will be treated as the name of the component, and the component itself will be default constructed, if applicable.
+```json
+"components": "MotionComponent"
 ```
 
 For more details on components, please view the [[dedicated article on the subject|Components]].
