@@ -1,5 +1,10 @@
 # States
 
+## Table of Contents
+* [Summary](#Summary)
+* [Thread Semantics](#Thread Semantics)
+* [Rules & Triggers](#Rules--Triggers)
+
 ## Summary
 
 A state is a configuration of an entity that can be activated on demand.
@@ -15,3 +20,7 @@ With that said, the concept behind a state is to be able to switch to it in orde
 ## Thread Semantics
 
 Upon activation a state launches any top-level [[threads|Threads]] associated with it. These threads begin execution immediately, unless otherwise configured. Threads themselves may also spawn their own sub-threads. Sub-threads usually do not have a tie to their originating thread, but they are inherently tied to the **state** that spawned their originating thread. This means that in the case of sub-threads, unless they are [[detached|Threads#Detachment]], the lifetime of the thread is still tied to the **state** that spawned it, <u>_implicitly terminating if the entity's state changes_</u>.
+
+## Rules & Triggers
+
+...
