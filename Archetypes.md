@@ -6,6 +6,7 @@
 * [Imports](#Imports)
 * [Components](#Components)
 * [States](#States)
+* [Rules & Triggers](#Rules-&-Triggers)
 * [Children](#Children)
 
 ## Summary
@@ -151,5 +152,7 @@ If the `states` field is a **string**, the value will be used as an `import` pat
 _Alternative keys allowed: `state`_
 
 For more details on their inner workings, please view the [[dedicated article on states|States]].
+
+### Rules & Triggers
 
 ### Children
