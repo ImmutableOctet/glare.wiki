@@ -26,7 +26,7 @@ Archetypes are generally considered _standalone structural elements_ that can be
 
 Archetypes and their contents are used to build a [factory](https://en.wikipedia.org/wiki/Factory_\(object-oriented_programming\)) data structure, used to instantiate multiple instances of a particular entity type.
 
-### Imports
+## Imports
 
 Imports allow the user to specify the name of another **archetype** to be merged in-place into the current entity, allowing for straight-forward composition.
 
@@ -53,7 +53,7 @@ e.g. Assuming archetype `A` imports archetype `B`, which in turn imports archety
 
 _Alternative keys allowed: `imports`, `modules`, `merge`_
 
-### Components
+## Components
 
 A **[[component|Components]]** is a (reflected) data type used to attach a particular property, behavior, or other attribute to an entity.
 
@@ -103,7 +103,7 @@ _Alternative keys allowed: `component`_
 
 For more details on components, please view the [[dedicated article on the subject|Components]].
 
-### States
+## States
 
 A **[[state|States]]** is a configuration of an entity that can be activated on demand.
 
@@ -161,6 +161,6 @@ _Alternative keys allowed: `state`_
 
 For more details on their inner workings, please view the [[dedicated article on states|States]].
 
-### Rules & Triggers
+## Rules & Triggers
 
-### Children
+## Children
