@@ -125,7 +125,7 @@ If the `states` field is an **object**, each entry's key is treated as the name 
 	}
 }
 ```
-or another **string**, providing an `import` path to for the desired state:
+or another **string**, providing an `import` path to the state definition:
 ```json
 "states":
 {
