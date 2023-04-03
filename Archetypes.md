@@ -174,7 +174,13 @@ Archetypes provide optional support for [[threads|Threads]], which allow for log
 
 Top-level threads begin execution immediately, although control-flow is largely left up to the archetype's implementer. These threads are tied to the archetype itself and will not terminate until either [[script|EntityScript]] execution completes, termination is explicitly requested, or the originating entity is destroyed.
 
-<sup>This means that if the entity's state changes, these _archetype threads_ will not terminate.</sup>
+<sup>This means that if the entity's state changes, these _archetype threads_ will not automatically terminate.</sup>
+
+Threads can be defined using the top-level `threads` field of the archetype. This field can be either an **array**, **string**, or **object**.
+
+
+
+_Alternative keys allowed: `do`, `execute`_
 
 ## Children
 
