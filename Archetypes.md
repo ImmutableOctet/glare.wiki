@@ -159,7 +159,7 @@ If the `states` field is a **string**, the value will be used as an `import` pat
 "states": "path/to/my_state"
 ```
 
-If a state is imported via an 'anonymous' **string** value, the state's name may be deduced via the `import` path.
+If a state is imported via an _anonymous_ **string** value, the state's name may be deduced via the `import` path.
 
 <sup>e.g. "path/to/my_state" will adopt the name `my_state`.</sup>
 
