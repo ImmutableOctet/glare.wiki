@@ -57,7 +57,9 @@ Components utilize the same general-purpose [[object construction rules|Object C
 
 ### States
 
-A state is a configuration of an entity that can be activated on demand. States are a combination of **logic** <sup>(event-triggers, threads, etc.)</sup> and **data** <sup>(components, variables, etc.)</sup>.
+A state is a configuration of an entity that can be activated on demand.
+
+States are a combination of **logic** <sup>(event-triggers, threads, etc.)</sup> and **data** <sup>(components, variables, etc.)</sup>.
 
 > <sup>States can be thought of as a (temporary) change of the entity's archetype.</sup>
 
