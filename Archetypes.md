@@ -178,7 +178,7 @@ Top-level threads begin execution immediately, although control-flow is largely 
 
 Threads can be defined using the top-level `threads` field of the archetype. This field can be either an **array**, **string**, or **object**.
 
-
+For details on how to declare and define threads, please view the [[dedicated article|Threads: JSON Declaration Syntax]] on the subject.
 
 _Alternative keys allowed: `do`, `execute`_
 
