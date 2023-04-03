@@ -51,6 +51,15 @@ e.g. Assuming archetype `A` imports archetype `B`, which in turn imports archety
 
 A **[[component|Components]]** is a (reflected) data type used to attach a particular property, behavior, or other attribute to an entity.
 
+Components can be initialized using the same general-purpose [[object construction rules|Object Construction: Rules and Syntax]] used throughout the engine.
+
+Example:
+```
+
+```
+
+For more details on components, please view the [[dedicated article on the subject|Components]].
+
 ### States
 
 A **[[state|States]]** is a configuration of an entity that can be activated on demand.
