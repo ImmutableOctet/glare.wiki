@@ -2,7 +2,7 @@
 
 ## Summary
 
-A **component** is a data type used to attach a particular property, behavior, or other attribute to an entity. Components commonly have the `Component` suffix.
+A **component** is a [data type](https://en.wikipedia.org/wiki/Data_structure) used to attach a particular property, behavior, or other attribute to an entity. Components commonly have the `Component` suffix.
 
 Under default configuration of the engine, many contexts allow for omission of the `Component` suffix by using `lower_snake_case` syntax. e.g. uses of `NameComponent` can be replaced with `name`, `CollisionComponent` with `collision`, etc.
 
