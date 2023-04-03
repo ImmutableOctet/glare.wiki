@@ -49,7 +49,7 @@ e.g. Assuming archetype `A` imports archetype `B`, which in turn imports archety
 
 ### Components
 
-A **[[component|Component]]** is a (reflected) data type used to attach a particular property, behavior, or other attribute to an entity.
+A **[[component|Components]]** is a (reflected) data type used to attach a particular property, behavior, or other attribute to an entity.
 
 ### States
 
