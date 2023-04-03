@@ -8,7 +8,9 @@ This article covers the standard behavior that **glare engine** uses to parse an
 
 ## Thread List Syntax
 
-If the `threads` field is an object, each element's key will be used as the [[thread's name|Threads#Names]], whereas the element's value will be used as the thread's [content](#Thread-Content):
+For supported constructs, a `threads` field is commonly used to declare or define what threads are available. This field can be either an **array**, **string**, or **object**.
+
+_If the `threads` field is an object, each element's key will be used as the [[thread's name|Threads#Names]], whereas the element's value will be used as its [content](#Thread-Content):_
 ```json
 "threads":
 {
@@ -19,6 +21,7 @@ If the `threads` field is an object, each element's key will be used as the [[th
 }
 ```
 
+If the `threads` field is an array, each element is enumerated and processed as an **_anonymous thread_**, meaning that the [[thread's name|Threads#Names]] is not explicitly set in the declaration phase, but could be later defined in the thread's [contents](#Thread-Content), using a [[`name` instruction|EntityScript#name]].
 
 ## Thread Content
 
