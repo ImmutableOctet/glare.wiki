@@ -57,7 +57,7 @@ Components can be initialized using the same general-purpose [[object constructi
 
 An entry for a component can either appear at top-level within the **archetype** object itself, or as an entry in an explicit `components` field of the **archetype** object.
 
-Example using components as top-level members of an archetype:
+_Example using components as **top-level members** of an **archetype**:_
 ```json
 "CollisionComponent":
 {
@@ -75,7 +75,7 @@ The explicit `components` field may be an **array**, **object**, or **string**.
 
 If the type is an object, each key corresponds to the name of a component, whereas the value follows standard [[object construction syntax|Object Construction: Rules and Syntax]].
 
-Example using dedicated `components` field as an **object**:
+_Example using dedicated `components` field as an **object**:_
 ```json
 "components":
 {
@@ -83,12 +83,12 @@ Example using dedicated `components` field as an **object**:
 }
 ```
 
-If the type is an **array**, each element is treated as the name of the component, and the component itself will be default constructed, if applicable.
+_If the type is an **array**, each element is treated as the name of the component, and the component itself will be default constructed, if applicable:_
 ```json
 "components": ["TransformComponent"]
 ```
 
-If the type is a **string**, the value will be treated as the name of the component, and the component itself will be default constructed, if applicable.
+_If the type is a **string**, the value will be treated as the name of the component, and the component itself will be default constructed, if applicable:_
 ```json
 "components": "MotionComponent"
 ```
@@ -108,6 +108,10 @@ A **[[state|States]]** is a configuration of an entity that can be activated on 
 By default, an entity is 'stateless' -- that is to say, unless explicitly set using the **`default_state` field**, an entity will not activate any of its states, despite being capable of activation.
 
 This can be useful, as we can make the assumption that an entity is in a 'dormant' or 'unactivated' state, until an initial state-change operation takes place. While in this dormant state, all other configurations are applied to the archetype as if the entity had no state definitions at all.
+
+States can be defined as elements of a top-level **`states`** field of the **archetype**.
+
+_Alternative keys allowed: `state`_
 
 For more details on their inner workings, please view the [[dedicated article on states|States]].
 
