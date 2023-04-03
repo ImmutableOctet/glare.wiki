@@ -48,3 +48,34 @@ _If the `threads` field is a **string**, the value is used directly as the [cont
 ## Thread Content
 
 A thread's content may be supplied as either an **array**, **string**, or **object**.
+
+### Array Syntax:
+If the thread's content is a an **array**, each element will be treated as an [[instruction|EntityScript#instructions]]. In most cases, these will be string values presenting lines of [[Entity Script|#EntityScript]] source code, although both nested **array** and **object** syntax is also supported.
+
+_Example of **string** elements:_
+```json
+[
+	"print(\"Waiting 10 seconds...\")",
+	"sleep(10)",
+	"print(\"10 seconds are up.\")"
+]
+```
+
+If a nested **array** is used, each element of the array is treated as an instruction to be bundled into a [[multi-instruction block|EntityScript#multi-instruction-blocks]], allowing for multiple actions to take place on one update tick.
+
+_Example of **array** elements:_
+```json
+[
+	[
+		"print(\"First operation, executed on first tick, along with Second and Third\")",
+		"print(\"Second operation, executed on first tick, along with First and Third\")",
+		"print(\"Third operation, executed on first tick, along with First and Second\")"
+	],
+	
+	"print(\"Fourth operation, executed on second tick\")",
+	"print(\"Fifth operation, executed on third tick\")",
+]
+```
+<sup>Sub-instructions in a multi-instruction block are always executed in-order, on the same thread update tick.</sup>
+
+If a nested **object** is used, the result is a manual `update` instruction. These instructions can be useful, as they provide a natural way of updating one or more components' members in a similar manor to a [[state|States]], or [[archetype|Archetypes]].
