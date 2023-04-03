@@ -113,7 +113,7 @@ By default, an entity is 'stateless' -- that is to say, unless explicitly set us
 
 This can be useful, as we can make the assumption that an entity is in a 'dormant' or 'unactivated' state, until an initial state-change operation takes place. While in this dormant state, all other configurations of the archetype are applied, as if the entity had no state definitions at all.
 
-States can be defined as elements of a top-level **`states`** field of the **archetype**. This `states` field may be an **object**, **array**, or **string**.
+States can be defined using the top-level **`states`** field of the **archetype**. This `states` field may be an **object**, **array**, or **string**.
 
 If the `states` field is an **object**, each entry's key is treated as the name of the state. The entry's value may be either an embedded JSON object, containing the state definition:
 ```json
