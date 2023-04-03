@@ -69,7 +69,7 @@ Example using components as top-level members of an archetype:
 }
 ```
 
-For the explicit `components` field, the type may itself either be an array, object or string.
+For the explicit `components` field, the type may itself either be an **array**, **object**, or **string**.
 
 If the type is an object, each key corresponds to the name of a component, whereas the value follows standard [[object construction syntax|Object Construction: Rules and Syntax]].
 
