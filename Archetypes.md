@@ -170,6 +170,8 @@ For more details on their inner workings, please view the [[dedicated article on
 
 ## Threads
 
+Archetypes provide optional support for [[threads|Threads]], which allow for logic to be tied to an instantiated entity. Top-level threads begin execution immediately, although control-flow is largely left up to the archetype's implementer. These threads are tied to the archetype itself and will not terminate until either [[script|EntityScript]] execution completes, termination is explicitly requested, or the originating entity is destroyed.
+
 ## Children
 
 ## Other Attributes
