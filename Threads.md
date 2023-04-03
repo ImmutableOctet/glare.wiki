@@ -13,3 +13,5 @@ A **thread** is an instance of executable [[EntityScript]] code, attached to an 
 ## Link Status
 
 ## Detachment
+
+## Termination
