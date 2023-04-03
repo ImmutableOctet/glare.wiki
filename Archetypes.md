@@ -174,4 +174,11 @@ For more details on their inner workings, please view the [[dedicated article on
 
 ## Other Attributes
 
-Archetypes have optional support for attaching 3D model data to an entity via the `model` field. If specified, this field must contain a **string** value representing a path to the desired model data. This path is similar to `import` paths as it takes into account the active directory of the archetype file.
+
+### model
+Archetypes have optional support for attaching 3D model data to an entity via the `model` field.
+
+If specified, this field must contain a **string** value representing a path to the desired model data. This path is similar to `import` paths as it takes into account the active directory of the archetype file.
+
+### default_state
+As noted in the [states](#States) section, the `default_state` field may be used to specify a **string** value containing the name of a state the entity will immediately activate upon creation. If this field is absent, the entity will assume an _inactive_ state, awaiting activation from an external source.
