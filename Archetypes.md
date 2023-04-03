@@ -167,6 +167,4 @@ _Alternative keys allowed: `state`_
 
 For more details on their inner workings, please view the [[dedicated article on states|States]].
 
-## Rules & Triggers
-
 ## Children
