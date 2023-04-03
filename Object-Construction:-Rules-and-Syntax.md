@@ -63,7 +63,7 @@ Object values follow the standard [JSON Object Syntax](#JSON-Object-Syntax).
 
 String values may be contextually treated as evaluable expressions.
 
-This allows for **indirection**, as the user is allowed to reference established values from other contexts, such as by calling functions exposed by the public API, or referencing the members of other objects. For example, when describing a component within an [[archetype|Archetypes]], you're allowed to reference the public values found in other components.
+This allows for **indirection**, as the user is allowed to reference established values from other contexts, such as by calling functions exposed by the public API, or referencing the members of other objects. For example, when describing a component within an **[[archetype|Archetypes]]**, you're allowed to reference the public values found in other components.
 
 > NOTE: \
 Cyclical dependencies may produce unintended side effects. In most cases, evaluation is performed linearly in the order of declaration.
