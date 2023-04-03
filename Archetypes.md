@@ -25,7 +25,7 @@ A good way to view archetypes is; a means of describing a particular piece of da
 
 Archetypes are generally considered _standalone structural elements_ that can be extended and freely reconfigured by the user, however, they can also be utilized to provide concrete behaviors, such as [**states**](#states), or as a side-effect of attaching a [**component**](#components).
 
-Archetypes and their contents are used to build a [factory](https://en.wikipedia.org/wiki/Factory_\(object-oriented_programming\)) data structure, used to instantiate multiple instances of a particular entity type.
+Archetypes and their contents are used to build a [factory](https://en.wikipedia.org/wiki/Factory_\(object-oriented_programming\)) data structure, used to instantiate multiple instances of a particular entity type. This means that archetypes themselves are treated as _primitive building blocks_ that are **not uniquely instantiated on their own**, but are instead instantiated indirectly as part of a greater **factory structure**.
 
 ## Imports
 
