@@ -28,7 +28,7 @@ Archetypes and their contents are used to build a [factory](https://en.wikipedia
 
 ## Imports
 
-Imports allow the user to specify the name of another **archetype** to be merged in-place into the current entity, allowing for straight-forward composition.
+Imports allow the user to specify the name of another **archetype** to be **merged** in-place into the current entity, allowing for straight-forward composition.
 
 Imports are processed first-to-last, meaning the latest import always takes precedence in the case of a conflict. e.g. if two archetypes contain definitions for the same component, the component definition from the archetype imported last will be used.
 
