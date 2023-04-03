@@ -2,7 +2,7 @@
 
 ## Table of Contents
 * [Summary](#Summary)
-* [Thread Semantics](#Thread Semantics)
+* [Thread Semantics](#Thread-Semantics)
 * [Rules & Triggers](#Rules--Triggers)
 
 ## Summary
