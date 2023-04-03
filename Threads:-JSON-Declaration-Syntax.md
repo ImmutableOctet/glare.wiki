@@ -102,8 +102,9 @@ These manual `update` instructions behave similarly to any other instruction, in
 
 ### String Syntax
 
-Direct usage of a **string** value (i.e. un-nested) allows for specification of a file path to an [[Entity Script|EntityScript]] detailing the thread's contents. This syntax allows for a thread's content to be stored remotely, allowing for a more intuitive development experience.
+Direct usage of a **string** value (i.e. un-nested) allows for specification of a file path to an [[Entity Script|EntityScript]] detailing the thread's contents.
 
+_This syntax allows for a thread's content to be stored remotely, allowing for a more intuitive development experience:_
 ```json
 "path/to/my_script"
 ```
@@ -112,4 +113,13 @@ Paths are relative to the owning construct's working directory. This in turn all
 
 ### Object Syntax
 
-Object syntax allows for the entirety of a thread's contents to be a manual `update` instruction. For more details, please view the nested **object** segment of the [Array Syntax](#array-syntax) section above.
+Object syntax allows for the entirety of a thread's contents to be a manual `update` instruction. For more details, please view the nested **object** segment of the [Array Syntax section](#array-syntax) above.
+
+_Example using object syntax:_
+```json
+{
+	"target": "parent",
+	
+	"+camera": { "fov": 120.0 }
+}
+```
