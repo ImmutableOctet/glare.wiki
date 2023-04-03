@@ -82,7 +82,7 @@ _Example of **array** elements:_
 ```
 <sup>Sub-instructions in a multi-instruction block are always executed in-order, on the same thread update tick.</sup>
 
-If a nested **object** is used, the result is a manual `update` instruction. These instructions can be useful, as they provide a natural way of updating one or more components' members in a similar manor to a [[state|States]], or [[archetype|Archetypes#Components]]:
+If a nested **object** is used, the result is a manual `update` instruction. These instructions can be useful, as they provide a natural way of updating one or more components' members in a similar manor to a **[[state|States]]**, or **[[archetype|Archetypes#Components]]**:
 ```json
 [
 	{
