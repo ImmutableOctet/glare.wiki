@@ -6,8 +6,6 @@ A **component** is a data type used to attach a particular property, behavior, o
 
 Components can range from simplistic [POD](https://en.wikipedia.org/wiki/Passive_data_structure)-like data structures to fully featured classes, but are commonly kept as simple as possible to allow for ease-of-use in **composition**.
 
-Components utilize the same general-purpose [[object construction rules|Object Construction: Rules and Syntax]] used throughout the engine.
-
 ## Component Types
 
 ### NameComponent
