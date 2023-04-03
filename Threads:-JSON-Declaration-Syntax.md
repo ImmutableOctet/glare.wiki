@@ -113,7 +113,7 @@ _This syntax allows for a thread's content to be stored remotely, allowing for a
 "path/to/my_script"
 ```
 
-Paths are relative to the owning construct's working directory. This in turn allows for better encapsulation for things like **[[states|States]]** or **[[archetypes|Archetypes]]** as script files can be contained in designated sub-directories.
+Paths are relative to the _owning construct_'s working directory. This in turn allows for better encapsulation for things like **[[states|States]]** or **[[archetypes|Archetypes]]** as script files can be contained in designated sub-directories.
 
 ### Object Syntax
 
