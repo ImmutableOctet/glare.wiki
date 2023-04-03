@@ -6,7 +6,7 @@
 * [Imports](#Imports)
 * [Components](#Components)
 * [States](#States)
-* [Rules & Triggers](#Rules-&-Triggers)
+* [Rules & Triggers](#Rules--Triggers)
 * [Children](#Children)
 
 ## Summary
