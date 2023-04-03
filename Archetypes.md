@@ -58,6 +58,6 @@ Components utilize the same general-purpose [[object construction rules|Object C
 ### States
 
 A [[state|States]] is a configuration of an entity that can be activated on demand.
-> <sup>States can be thought of as a (temporary) change of the entity's archetype.</sup>
+<sup>States can be thought of as a (temporary) change of the entity's archetype.</sup>
 
-For more details on **states** and their inner workings, please view the [[dedicated article on states|States]].
+For more details on their inner workings, please view the [[dedicated article on the subject|States]].
