@@ -78,9 +78,37 @@ _Example of **array** elements:_
 ```
 <sup>Sub-instructions in a multi-instruction block are always executed in-order, on the same thread update tick.</sup>
 
-If a nested **object** is used, the result is a manual `update` instruction. These instructions can be useful, as they provide a natural way of updating one or more components' members in a similar manor to a [[state|States]], or [[archetype|Archetypes]].
+If a nested **object** is used, the result is a manual `update` instruction. These instructions can be useful, as they provide a natural way of updating one or more components' members in a similar manor to a [[state|States]], or [[archetype|Archetypes#Components]]:
+```json
+[
+	{
+		"NameComponent": "Some Name"
+	}
+]
+```
 
+Manual `update` instructions also have an optional `target` field, which allows for specification of a different to be updated than the context (i.e. owning) entity. This can be performed using [[Entity Reference Syntax|EntityScript#entity-references]]:
+```json
+[
+	{
+		"target": "child(my_child)",
+		
+		"NameComponent": "Some Name for my_child",
+	}	
+]
+```
+
+These manual `update` instructions behave similarly to any other instruction, in that they execute in their entirety once reached. This means that multiple components may be updated in a single update tick.
+
+### String Syntax
+
+Direct usage of a **string** value (i.e. un-nested) allows for specification of a file path to an [[Entity Script|EntityScript]] detailing the thread's contents. This syntax allows for a thread's content to be stored remotely, allowing for a more intuitive development experience.
+
+```json
+"path/to/my_script"
+```
+
+Paths are relative to the owning construct's working directory. This in turn allows for better encapsulation for things like **[[states|States]]** or **[[archetypes|Archetypes]]** as script files can be contained in designated sub-directories.
 
 ### Object Syntax
 
-### String Syntax
