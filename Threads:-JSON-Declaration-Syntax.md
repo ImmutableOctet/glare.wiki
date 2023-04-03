@@ -1,0 +1,11 @@
+# Threads: JSON Declaration Syntax
+
+## Summary
+
+**Entity threads** are supported by a number of constructs throughout the engine. Most notably, this includes features like **[[archetypes|Archetypes]]** and **[[states|States]]**.
+
+This article covers the standard behavior that glare engine uses to parse and process thread definitions in these circumstances.
+
+## Syntax
+
+If the `threads` field is an object, each element's key will be used as the thread's name, and .
