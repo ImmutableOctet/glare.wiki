@@ -75,7 +75,7 @@ The explicit `components` field may be an **array**, **object**, or **string**.
 
 If the type is an object, each key corresponds to the name of a component, whereas the value follows standard [[object construction syntax|Object Construction: Rules and Syntax]].
 
-Example using dedicated `components` field as an object:
+Example using dedicated `components` field as an **object**:
 ```json
 "components":
 {
@@ -83,12 +83,12 @@ Example using dedicated `components` field as an object:
 }
 ```
 
-If the type is an array, each element is treated as the name of the component, and the component itself will be default constructed, if applicable.
+If the type is an **array**, each element is treated as the name of the component, and the component itself will be default constructed, if applicable.
 ```json
 "components": ["TransformComponent"]
 ```
 
-If the type is a string, the value will be treated as the name of the component, and the component itself will be default constructed, if applicable.
+If the type is a **string**, the value will be treated as the name of the component, and the component itself will be default constructed, if applicable.
 ```json
 "components": "MotionComponent"
 ```
