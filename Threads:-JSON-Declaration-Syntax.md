@@ -21,7 +21,7 @@ _If the `threads` field is an object, each element's key will be used as the [[t
 }
 ```
 
-If the `threads` field is an array, each element is enumerated and processed as an **_anonymous thread_**, meaning that the [[thread's name|Threads#Names]] is not explicitly set in the declaration phase, but could be later defined in the thread's [contents](#Thread-Content), using a [[`name` instruction|EntityScript#name]].
+If the `threads` field is an array, each element is enumerated and processed as an **_anonymous thread_**, meaning that the [[thread's name|Threads#Names]] is not explicitly set in the declaration phase, but could be later defined in the thread's [contents](#Thread-Content), using a [[`name`|EntityScript#name]] instruction.
 
 ## Thread Content
 
