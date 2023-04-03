@@ -25,7 +25,9 @@ A good way to view archetypes is; a means of describing a particular piece of da
 
 Archetypes are generally considered _standalone structural elements_ that can be extended and freely reconfigured by the user, however, they can also be utilized to provide concrete behaviors, such as [**states**](#states), or as a side-effect of attaching a [**component**](#components).
 
-Archetypes and their contents are used to build a [factory](https://en.wikipedia.org/wiki/Factory_\(object-oriented_programming\)) data structure, used to instantiate multiple instances of a particular entity type. This means that archetypes themselves are treated as _primitive building blocks_ that are **not uniquely instantiated on their own**, but are instead instantiated indirectly as part this greater **factory structure**. As such, processed archetypes are able to be mutated as the entity's factory definition is built, allowing for unique combinations that can change the original meaning or behavior of a particular element.
+## Composition
+
+Archetypes and their contents are used to build a [factory](https://en.wikipedia.org/wiki/Factory_\(object-oriented_programming\)) data structure, used to instantiate multiple instances of a particular entity type. This means that archetypes themselves are treated as _primitive building blocks_ that are **not uniquely instantiated on their own**, but are instead instantiated indirectly as part of this greater **factory structure**. As such, processed archetypes are able to be mutated as the entity's factory definition is built, allowing for unique combinations that can change the original meaning or behavior of a particular element.
 
 For example, you could have one **archetype** that is responsible for controlling which [threads](#Threads) or [[actions|States#rules--triggers]] execute when specific events occur, but not define the threads themselves. You could then, for various entity configurations, use composition to import different implementations that suit your needs, without needing to have the original archetype know anything about the different types of entities, or their concrete implementations.
 
