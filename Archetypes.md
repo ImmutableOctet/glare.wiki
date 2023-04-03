@@ -2,8 +2,11 @@
 
 ## Table of Contents
 
+* [Summary](#Summary)
 * [Imports](#Imports)
+* [Components](#Components)
 * [States](#States)
+* [Children](#Children)
 
 ## Summary
 
