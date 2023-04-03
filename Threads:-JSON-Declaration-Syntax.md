@@ -91,7 +91,7 @@ If a nested **object** is used, the result is a manual `update` instruction. The
 ]
 ```
 
-Manual `update` instructions also have an optional `target` field, which allows for specification of a different to be updated than the context (i.e. owning) entity. This can be performed using [[Entity Reference Syntax|EntityScript#entity-references]]:
+Manual `update` instructions also have an optional `target` field, which allows for specification of a _different entity_ to be updated than the _context entity_. This can be performed using [[Entity Reference Syntax|EntityScript#entity-references]]:
 ```json
 [
 	{
