@@ -119,7 +119,7 @@ Paths are relative to the _owning construct_'s working directory. This in turn a
 
 Object syntax allows for the entirety of a thread's contents to be a manual `update` instruction. For more details, please view the nested **object** segment of the [Array Syntax section](#array-syntax) above.
 
-_Example using object syntax:_
+_Example using **object** syntax:_
 ```json
 {
 	"target": "parent",
