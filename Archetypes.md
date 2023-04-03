@@ -69,7 +69,7 @@ Example using components as top-level members of an archetype:
 }
 ```
 
-<u>The explicit `components` field may be an **array**, **object**, or **string**.</u>
+The explicit `components` field may be an **array**, **object**, or **string**.
 
 If the type is an object, each key corresponds to the name of a component, whereas the value follows standard [[object construction syntax|Object Construction: Rules and Syntax]].
 
@@ -90,6 +90,8 @@ If the type is a string, the value will be treated as the name of the component,
 ```json
 "components": "MotionComponent"
 ```
+
+If a `components` field and top-level component definitions both exists, the contents of the `components` field are processed first.
 
 For more details on components, please view the [[dedicated article on the subject|Components]].
 
