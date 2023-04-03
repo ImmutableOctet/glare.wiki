@@ -112,3 +112,4 @@ Paths are relative to the owning construct's working directory. This in turn all
 
 ### Object Syntax
 
+Object syntax allows for the entirety of a thread's contents to be a manual `update` instruction. For more details, please view the nested **object** segment of the [Array Syntax](#array-syntax) section above.
