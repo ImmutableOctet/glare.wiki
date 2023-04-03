@@ -47,6 +47,8 @@ Cyclic imports may produce undefined behavior. Be sure to only ever establish on
 e.g. Assuming archetype `A` imports archetype `B`, which in turn imports archetype `C`, \
 **`C` shall never import `A` or `B`, and `B` shall never import `A`**
 
+_Alternative keys allowed: `imports`, `modules`, `merge`_
+
 ### Components
 
 A **[[component|Components]]** is a (reflected) data type used to attach a particular property, behavior, or other attribute to an entity.
@@ -93,6 +95,8 @@ If the type is a string, the value will be treated as the name of the component,
 
 _If both the `components` field, and top-level component definitions exist in the same archetype, the contents of the `components` field shall be processed first._
 
+_Alternative keys allowed: `component`_
+
 For more details on components, please view the [[dedicated article on the subject|Components]].
 
 ### States
@@ -101,4 +105,8 @@ A **[[state|States]]** is a configuration of an entity that can be activated on 
 
 <sup>States can be thought of as a (temporary) change of the entity's archetype.</sup>
 
-For more details on their inner workings, please view the [[dedicated article on the subject|States]].
+
+
+For more details on their inner workings, please view the [[dedicated article on states|States]].
+
+### Children
