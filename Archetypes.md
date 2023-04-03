@@ -91,7 +91,7 @@ If the type is a string, the value will be treated as the name of the component,
 "components": "MotionComponent"
 ```
 
-If a `components` field and top-level component definitions both exists, the contents of the `components` field are processed first.
+If both the `components` field and top-level component definitions exist in the same archetype, the contents of the `components` field shall be processed first.
 
 For more details on components, please view the [[dedicated article on the subject|Components]].
 
