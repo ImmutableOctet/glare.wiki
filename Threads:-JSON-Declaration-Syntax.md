@@ -6,6 +6,6 @@
 
 This article covers the standard behavior that **glare engine** uses to parse and process thread definitions in these circumstances.
 
-## Syntax
+## Thread List Syntax
 
-If the `threads` field is an object, each element's key will be used as the thread's name, and .
+If the `threads` field is an object, each element's key will be used as the [[thread's name|Threads#Names]], whereas the element's value will be used as the thread's content.
