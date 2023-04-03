@@ -56,7 +56,7 @@ _Alternative keys allowed: `imports`, `modules`, `merge`_
 
 A **[[component|Components]]** is a (reflected) data type used to attach a particular property, behavior, or other attribute to an entity.
 
-Components can be initialized using the same general-purpose [[object construction rules|Object Construction: Rules and Syntax]] used throughout the engine.
+Components can be initialized with the same general-purpose [[object construction rules|Object Construction: Rules and Syntax]] used throughout the engine.
 
 An entry for a component can either appear at top-level within the **archetype** object itself, or as an entry in an explicit `components` field of the **archetype** object.
 
