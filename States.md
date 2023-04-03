@@ -2,7 +2,7 @@
 
 ## Table of Contents
 * [Summary](#Summary)
-* [Thread Semantics](#Thread-Semantics)
+* [Threads](#Threads)
 * [Rules & Triggers](#Rules--Triggers)
 
 ## Summary
@@ -17,9 +17,15 @@ For example, a state can opt to change a component in such a way that the modifi
 
 With that said, the concept behind a state is to be able to switch to it in order to **_conditionally change the behavior of an entity_**. This does have the implication that the state will behave consistently, although _this may not always be the case in practice_.
 
-## Thread Semantics
+## Threads
 
 Upon activation a state launches any top-level [[threads|Threads]] associated with it. These threads begin execution immediately, unless otherwise configured. Threads themselves may also spawn their own sub-threads. Sub-threads usually do not have a tie to their originating thread, but they are inherently tied to the **state** that spawned their originating thread. This means that in the case of sub-threads, unless they are [[detached|Threads#Detachment]], the lifetime of the thread is still tied to the **state** that spawned it, <u>_implicitly terminating if the entity's state changes_</u>.
+
+Threads can be defined using the top-level `threads` field of the **state**. This field can be either an **array**, **string**, or **object**.
+
+**_For details on how to declare and define threads, please view the [[dedicated article|Threads: JSON Declaration Syntax]] on the subject._**
+
+_Alternative keys allowed: `do`, `execute`_
 
 ## Rules & Triggers
 
