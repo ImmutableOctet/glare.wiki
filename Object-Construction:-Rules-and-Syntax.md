@@ -89,7 +89,7 @@ In the case of a known or _inferred_ type, comma separated values may be used as
 
 ## Runtime Object Construction & Modification
 
-Generally speaking, actual object construction is a deferred step, such as is the case with [[components|Components]], found in [[archetypes|Archetypes]]. This is an intrinsic feature of the engine and is quite useful when the user intends to build several object instances from the same description.
+Generally speaking, actual object construction is a deferred step, such as is the case with **[[components|Components]]**, found in **[[archetypes|Archetypes]]**. This is an intrinsic feature of the engine and is quite useful when the user intends to build several object instances from the same description.
 
 However, there are many cases where construction or in-place modification of a type is performed immediately after the processing and parsing phases. e.g. in the case of `engine::load`, construction or modification is performed right away.
 
