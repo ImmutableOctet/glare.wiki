@@ -40,7 +40,7 @@ _If the `threads` field is an **array**, each element is enumerated and processe
 ]
 ```
 
-_If the `threads` field is a **string**, the value is used directly as the [content](#Thread-Content) of the string, meaning a single thread will be loaded from the path specified:_
+_If the `threads` field is a **string**, the value is used directly as the [content](#Thread-Content) of the thread, meaning a single thread will be loaded from the path specified:_
 ```json
 "threads": "path/to/some_thread"
 ```
