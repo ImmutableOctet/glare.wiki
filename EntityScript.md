@@ -19,6 +19,8 @@ For a full list of built-in instructions, [see below](#List-of-Instructions).
 
 ### Object Construction
 
+### Type Casts
+
 ### Thread Control-Flow Syntax
 
 ### Entity References
