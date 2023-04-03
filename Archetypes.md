@@ -115,7 +115,9 @@ This can be useful, as we can make the assumption that an entity is in a 'dorman
 
 States can be defined using the top-level **`states`** field of the **archetype**. This `states` field may be an **object**, **array**, or **string**.
 
-If the `states` field is an **object**, each entry's key is treated as the name of the state. The entry's value may be either an embedded JSON object, containing the state definition:
+If the `states` field is an **object**, each entry's key is treated as the name of the state.
+
+_The entry's value may be either an embedded JSON object, containing the state definition:_
 ```json
 "states":
 {
@@ -125,7 +127,7 @@ If the `states` field is an **object**, each entry's key is treated as the name 
 	}
 }
 ```
-or another **string**, providing an `import` path to the state definition:
+_or another **string**, providing an `import` path to the state definition:_
 ```json
 "states":
 {
