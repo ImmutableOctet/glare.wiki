@@ -68,7 +68,7 @@ This allows for **indirection**, as the user is allowed to reference established
 > NOTE: \
 Cyclical dependencies may produce unintended side effects. In most cases, evaluation is performed linearly in the order of declaration.
 
-String values may also be implicitly or explicitly converted to a type using `:` cast or [[construction|EntityScript#object-construction]] `()` syntax.
+String values may also be implicitly or explicitly converted to a type using `:` [[cast|EntityScript#type-casts]] or [[construction|EntityScript#object-construction]] `()` syntax.
 
 To avoid implicit evaluation of string values, double quotes `"` may be used to declare a string literal. In the case of JSON formatted strings, these quotes must be escaped using the `\` character.
 
