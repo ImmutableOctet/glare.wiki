@@ -190,8 +190,14 @@ _Alternative keys allowed: `do`, `execute`_
 
 ## Children
 
-## Other Attributes
+**Children** are statically listed entities to be constructed alongside the entity utilizing the **archetype**.
 
+For example, an entity (factory, composed of **archetypes**) could feature various components and logic used to implement a 'player' object's functionality, but not care about how that player is represented in a scene.
+
+This entity could remain relatively self-contained by leveraging a _child_ entity whose purpose is to encapsulate the _visual representation_ of the 'player' object through use of a `ModelComponent` and `AnimationComponent`.</sup>
+
+
+## Other Attributes
 
 ### Model
 Archetypes have optional support for attaching 3D model data to an entity via the `model` field.
