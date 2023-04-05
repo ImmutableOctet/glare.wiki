@@ -25,9 +25,9 @@ With that said, the concept behind a state is to be able to switch to it in orde
 
 Imports allow for states to _transitively_ include other states into the final entity. These imported states are commonly referred to as 'sub-states', and may be seen as sub-operations to be performed under specific conditions.
 
-An import declaration may be performed using the top-level `import` field.
+An import declaration may be performed using the top-level `import` field. This field behaves identically to an archetype's `states` field.
 
-This field behaves identically to an archetype's `states` field. For details on how to declare imports, [[click here|Archetypes#states]].
+**For details on how to declare imports, [[click here|Archetypes#states]].**
 
 _Alternative keys allowed: `imports`, `state`, `states`_
 
