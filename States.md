@@ -122,9 +122,15 @@ _Alternative keys allowed: `persist`, `share`, `shared`, `=`_
 
 ### Add
 
+Adds one or more components to an entity for the duration of the state. The added components are **implicitly removed** upon state-change.
+
+<sup>NOTE: If the entity had these components _prior_ to this **add** operation, the components will still be removed upon state-change.</sup>
+
 _Alternative keys allowed: `+`_
 
 ### Remove
+
+Removes a component from an entity during the activation of the state. The removed component **will not** be implicitly restored upon state-change.
 
 _Alternative keys allowed: `-`_
 
