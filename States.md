@@ -131,6 +131,8 @@ Please take note that since this is a component mutation, any _unmodified_ data 
 
 ...then no other field would be affected.
 
+As noted above, these changes will persist, even after the state's lifetime.
+
 _Alternative keys allowed: `persist`, `share`, `shared`, `=`_
 
 ### Add
