@@ -3,7 +3,7 @@
 ## Table of Contents
 * [Summary](#Summary)
 * [Imports](#Imports)
-* [Merge](#Merge-Operations)
+* [Merge Operations](#Merge-Operations)
 * [Threads](#Threads)
 * [Delayed Activation](#Delayed-Activation)
 * [Rules & Triggers](#Rules--Triggers)
