@@ -59,7 +59,7 @@ If the type is an **array**, the contents will be enumerated, merging each **str
 ]
 ```
 
-<sup>Merge operations differ from state **[imports](#Imports)** by allowing the combination of multiple state definitions into one activatable state.</sup>
+<sup>Merge operations differ from state **[imports](#Imports)**, by allowing the combination of multiple state definitions into one activatable state.</sup>
 
 ## Threads
 
