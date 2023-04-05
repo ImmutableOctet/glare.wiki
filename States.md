@@ -28,10 +28,51 @@ Threads can be defined using the top-level `threads` field of the **state**. Thi
 
 _Alternative keys allowed: `do`, `execute`_
 
+## Delayed Activation
+
+States allow for delayed activation through the top-level `delay` field. If specified, all non-critical operations that would take place on state change/activation will be delayed.
+
+```json
+"delay": "10"
+```
+<sup>Delays transitioning to this state for 10 seconds.</sup>
+
 ## Rules & Triggers
 
 ...
 
 ## Component Manipulation
 
-...
+States provide several features that allow the developer to manipulate an entity's state through the configuration of its components.
+
+### Persist
+
+_Alternative keys allowed: `share`, `shared`, `modify`, `=`_
+
+### Add
+
+_Alternative keys allowed: `+`_
+
+### Remove
+
+_Alternative keys allowed: `-`_
+
+### Exclude
+
+_Alternative keys allowed: `frozen`, `freeze`, `%`, `^`_
+
+### Store
+
+_Alternative keys allowed: `store`, `storage`, `include`, `temp`, `temporary`, `#`_
+
+### Local
+
+_Alternative keys allowed: `local_storage`, `isolate`, `isolated`_
+
+### Copy
+
+_Alternative keys allowed: `local_copy`
+
+### Clone
+
+_Alternative keys allowed: `init_copy`, `local_modify`, "copy_once"
