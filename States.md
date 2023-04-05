@@ -210,6 +210,9 @@ This feature can be invoked using the state's top-level `local` field, which use
 	"NameComponent": "Local Instance of NameComponent"
 }
 ```
+```json
+"local": ["VelocityComponent"]
+```
 
 _Alternative keys allowed: `local_storage`, `isolate`, `isolated`_
 
@@ -238,5 +241,9 @@ _Alternative keys allowed: `local_copy`_
 ### Clone
 
 Creates a divergent (persistently stored) copy of one or more components at the time of _first state activation_.
+
+A cloned component has similar properties to **local** and **copy** in that its existence is contained within the state that created it. The way in which **clone** differs, however, is that a clone is created the first time a state is activated, tying its lifetime not to a _particular_ activation of a state, but rather _all activations_ of that state for that entity. This in turn turns a component into a semi-permanent store of data that can be referenced across state activations.
+
+<sup>**Local** components have similar isolative properties, but may include modifications that overwrite existing component-state.</sup>
 
 _Alternative keys allowed: `init_copy`, `local_modify`, `copy_once`_
