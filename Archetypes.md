@@ -139,7 +139,7 @@ A **[[state|States]]** is a configuration of an entity that can be activated on 
 
 <sup>States can be thought of as a (temporary) change of the entity's archetype.</sup>
 
-By default, an entity is 'stateless' -- that is to say, unless explicitly set using the **`default_state` field**, an entity will not activate any of its states, despite being capable of activation.
+By default, an entity is 'stateless' -- that is to say, unless explicitly set using the **[default_state](#default-state) field**, an entity will not activate any of its states, despite being capable of activation.
 
 This can be useful, as we can make the assumption that an entity is in a 'dormant' or 'inactive' state, until an initial state-change operation takes place. While in this dormant state, all other configurations of the archetype are applied, as if the entity had no state definitions at all.
 
