@@ -30,3 +30,7 @@ _Alternative keys allowed: `do`, `execute`_
 ## Rules & Triggers
 
 ...
+
+## Component Manipulation
+
+...
