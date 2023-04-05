@@ -244,8 +244,6 @@ If an entity has children, that entity will become _partially instantiated_ whil
 Archetypes have optional support for attaching 3D model data to an entity via the `model` field.
 
 If specified, this field must contain a **string** value representing a path to the desired model data:
-
-_Example:_
 ```json
 "model": "path/to/my_model.xyz"
 ```
