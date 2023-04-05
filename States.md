@@ -25,15 +25,38 @@ With that said, the concept behind a state is to be able to switch to it in orde
 
 ## Merge Operations
 
-A **merge** operation is a means of combining two or more **states** into one. This is similar to how archetypes are _composed_, as it allows for states themselves to be split into _composite_ elements, giving greater flexibility in construction.
-
-A merge operation can be performed using the state's top-level `merge` field.
+A **merge** operation is a means of combining two or more **states** into one. This is similar to how archetypes are _composed_, as it allows for states themselves to be split into _composite_ elements, giving greater flexibility in construction. A merge operation can be performed using the state's top-level `merge` field.
 
 The `merge` field can be either a **string**, **object**, or **array** value.
 
 In the case of a **string**, the value is used as a path to the state with which to merge:
 ```json
 "merge": "path/to/composite_state"
+```
+
+In the case of an **object**, the contents will be used in-line as the merging state:
+```json
+"merge":
+{
+	"rules":
+	{
+		"OnButtonPressed|Button::Jump":
+		"print": ["Jump button pressed"]
+	}
+}
+```
+
+If the type is an **array**, the contents will be enumerated, merging each **string** or **object** element accordingly:
+```json
+"merge":
+[
+	"path/to/some_state",
+	"path/to/some_other_state",
+	
+	{
+		"delay": 3.5
+	}
+]
 ```
 
 Merge operations differ from state **[imports](#Imports)**, which allow the user to import a state as a whole (_concrete_) instance to activate, rather than a _composite_ element to merge with.
@@ -53,7 +76,7 @@ _Alternative keys allowed: `do`, `execute`_
 States allow for delayed activation through the top-level `delay` field. If specified, all non-critical operations that would take place on state-change will be delayed.
 
 ```json
-"delay": "10"
+"delay": 10
 ```
 <sup>Delays completion of a transition to this state for 10 seconds.</sup>
 
