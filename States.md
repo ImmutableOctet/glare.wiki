@@ -179,7 +179,7 @@ _...or as an **array** of strings:_
 "remove": ["ModelComponent", "GravityComponent"]
 ```
 
-As noted above, **the removed components are dropped completely**, regardless of any further transitions to another state.
+As noted above, the removed components **are dropped completely**, regardless of any further transitions to another state.
 
 _Alternative keys allowed: `-`_
 
