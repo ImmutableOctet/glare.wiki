@@ -48,9 +48,9 @@ _Alternative keys allowed: `timer`, `wait`_
 
 States provide several features that allow the developer to manipulate an entity's state through the configuration of its components.
 
-### Persist
+### Modify
 
-_Alternative keys allowed: `share`, `shared`, `modify`, `=`_
+_Alternative keys allowed: `persist`, `share`, `shared`, `=`_
 
 ### Add
 
