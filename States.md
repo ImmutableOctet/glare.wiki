@@ -54,7 +54,7 @@ Mutates an entity in a way that persists regardless of the active state.
 
 <sup>i.e. modifies components without preserving their previous member-values.</sup>
 
-This feature can be invoked using the state's top-level `modify` field, which takes standard component syntax for modification.
+This feature can be invoked using the state's top-level `modify` field, which uses [[standard component syntax|Archetypes#components]] for modification.
 
 _Alternative keys allowed: `persist`, `share`, `shared`, `=`_
 
