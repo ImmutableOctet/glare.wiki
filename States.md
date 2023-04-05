@@ -157,13 +157,25 @@ This feature can be invoked using the state's top-level `add` field, which uses 
 }
 ```
 
-Please note that since this is a component mutation, any _unmodified_ data members are left **as-is**. So in the case of an existing `GravityComponent` in the above example, no modification will take place. However, the _decaying_ behavior of `add` **does** take place, meaning that even though we didn't modify the members of `GravityComponent`, it will still be removed at the end of the state's lifetime. Additionally, if `GravityComponent` did not previously exist in the above example, it would be default initialized.
+Please note that since this is a component mutation, any _unmodified_ data members are left **as-is**. So in the case of an existing `GravityComponent` in the first example, no modification will take place. However, the _decaying_ behavior of `add` **does** take place, meaning that even though we didn't modify the members of `GravityComponent`, it will still be removed at the end of the state's lifetime.
+
+Additionally, if `GravityComponent` did not previously exist in these examples, it would be (default) initialized, then modified if applicable.
 
 _Alternative keys allowed: `+`_
 
 ### Remove
 
 Removes a component from an entity during the activation of the state. The removed component **will not** be implicitly restored upon state-change.
+
+This feature can be invoked using the state's top-level `remove` field. Unlike `add`, this does not take advantage of standard component syntax, instead opting for components names as input. These names can be provided as either a **string** or **array** or strings:
+```json
+"remove": "ModelComponent"
+```
+```json
+"remove": ["ModelComponent", "GravityComponent"]
+```
+
+As noted above, the removed components are dropped completely, regardless of any further transitions to another state.
 
 _Alternative keys allowed: `-`_
 
