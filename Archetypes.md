@@ -36,13 +36,23 @@ For example, you could have one **archetype** that is responsible for controllin
 
 ## Instantiation
 
-
 ### Overview
 An instantiation can be performed with any archetype, and in doing so, a shared _[factory](https://en.wikipedia.org/wiki/Factory_\(object-oriented_programming\))_ data structure is created, reducing overhead on repeated executions. It is common to use a _dedicated archetype_ to be invoked for a particular game object implementation. In this pattern, this _dedicated archetype_ would be responsible for aggregating other archetypes in a centralized location, separating what design elements are considered _composite_ vs. what is considered _concrete_.
 
 ### Partial Instantiation
 
 An entity is considered partially instantiated prior to attachment of its _environment-dependent_ components (i.e. indirection). Attachment and evaluation of these components is normally delayed until all other derived entities (such as [children](#Children)) are themselves instantiated. This allows the developer to reference elements of other entities and components during the instantiation phase.
+
+### Paths
+
+Paths are used by archetypes in several places, primarily for _imports_ and _external resources_.
+
+_Paths are relative, taking into account several working directories established by the instantiating environment. These working directories are, in order of priority:_
+
+* The Instantiated Archetype's Directory
+* A Context-Specific Shared Directory
+* The Service's Archetype Root Path
+* The Engine's Archetype Root Path
 
 ## Imports
 
