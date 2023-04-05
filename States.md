@@ -60,13 +60,13 @@ _Alternative keys allowed: `+`_
 
 _Alternative keys allowed: `-`_
 
+### Include
+
+_Alternative keys allowed: `store`, `storage`, `temp`, `temporary`, `#`_
+
 ### Exclude
 
 _Alternative keys allowed: `frozen`, `freeze`, `%`, `^`_
-
-### Store
-
-_Alternative keys allowed: `store`, `storage`, `include`, `temp`, `temporary`, `#`_
 
 ### Isolate
 
