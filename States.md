@@ -201,9 +201,37 @@ _Alternative keys allowed: `frozen`, `freeze`, `%`, `^`_
 
 Defines **local** component instances to be encapsulated by the **state**.
 
-_Alternative keys allowed: `local_storage`, `isolated`, `isolated`_
+This feature allows a state to own a completely isolated version of a component, whose lifetime is linked with the current activation of the state. The benefit of this is that any existing components are stored while the state is active, meaning all changes to these isolated instances are effectively temporary, decaying with the state they originated from.
+
+This feature can be invoked using the state's top-level `local` field, which uses [[standard component syntax|Archetypes#components]] for initialization:
+```json
+"local":
+{
+	"NameComponent": "Local Instance of NameComponent"
+}
+```
+
+_Alternative keys allowed: `local_storage`, `isolate`, `isolated`_
 
 ### Copy
+
+Creates an isolated, state-local **copy** of one or more components. This functions similarly to **[local](#Local)** in that the component instances created are completely isolated from the components the entity had prior to state activation.
+
+The main benefit of **copy** over **local** is that **copy** allows the developer to adopt a snapshot of a component at the point of state activation, rather than supplying completely new values.
+
+This feature can be invoked using the state's top-level `copy` field, which uses [[standard component syntax|Archetypes#components]] for _modification_:
+```json
+"copy": ["VelocityComponent"]
+```
+```json
+"copy":
+{
+	"PointLightComponent":
+	{
+		"linear": "0.005"
+	}
+}
+```
 
 _Alternative keys allowed: `local_copy`_
 
