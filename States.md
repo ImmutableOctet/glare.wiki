@@ -59,7 +59,7 @@ If the type is an **array**, the contents will be enumerated, merging each **str
 ]
 ```
 
-<sup>Merge operations differ from state **[imports](#Imports)**, which allow the user to import a state as a whole (_concrete_) instance to activate, rather than as a _composite_ element to merge with.</sup>
+<sup>Merge operations differ from state **[imports](#Imports)** by allowing the combination of multiple state definitions into one activatable state.</sup>
 
 ## Threads
 
