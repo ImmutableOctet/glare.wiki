@@ -25,6 +25,10 @@ With that said, the concept behind a state is to be able to switch to it in orde
 
 ## Merge Operations
 
+A **merge** operation is a means of combining two or more **states** into one.
+
+This is similar to how archetypes are _composed_, as it allows for states themselves to be split into _composite_ elements, giving greater flexibility in construction. This differs from state **[imports](#Imports)**, which allow the user to import a state as a whole (_concrete_) instance, rather than a _composite_ element.
+
 ## Threads
 
 Upon activation a state launches any top-level [[threads|Threads]] associated with it. These threads begin execution immediately, unless otherwise configured. Threads themselves may also spawn their own sub-threads. Sub-threads usually do not have a tie to their originating thread, but they are inherently tied to the **state** that spawned their originating thread. This means that in the case of sub-threads, unless they are [[detached|Threads#Detachment]], the lifetime of the thread is still tied to the **state** that spawned it, <u>_implicitly terminating if the entity's state changes_</u>.
