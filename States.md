@@ -68,9 +68,9 @@ _Alternative keys allowed: `frozen`, `freeze`, `%`, `^`_
 
 _Alternative keys allowed: `store`, `storage`, `include`, `temp`, `temporary`, `#`_
 
-### Local
+### Isolate
 
-_Alternative keys allowed: `local_storage`, `isolate`, `isolated`_
+_Alternative keys allowed: `local`, `local_storage`, `isolated`_
 
 ### Copy
 
