@@ -31,12 +31,12 @@ A merge operation can be performed using the state's top-level `merge` field.
 
 The `merge` field can be either a **string**, **object**, or **array** value.
 
-In the case of a **string**, the value is used as a path to the state with which to merge:
+_In the case of a **string**, the value is used as a path to the state with which to merge:_
 ```json
 "merge": "path/to/composite_state"
 ```
 
-In the case of an **object**, the contents will be used in-line as the merging state:
+_In the case of an **object**, the contents will be used in-line as the merging state:_
 ```json
 "merge":
 {
@@ -48,7 +48,7 @@ In the case of an **object**, the contents will be used in-line as the merging s
 }
 ```
 
-In the case of an **array**, the contents will be enumerated, merging each **string** or **object** element accordingly:
+_In the case of an **array**, the contents will be enumerated, merging each **string** or **object** element accordingly:_
 ```json
 "merge":
 [
