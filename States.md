@@ -56,7 +56,9 @@ States provide several features that allow the developer to manipulate an entity
 
 ### Modify
 
-Mutates an entity in a way that persists regardless of the active state. This feature can be invoked using the state's top-level `modify` field, which uses [[standard component syntax|Archetypes#components]] for modification:
+Mutates an entity in a way that persists regardless of the active state.
+
+This feature can be invoked using the state's top-level `modify` field, which uses [[standard component syntax|Archetypes#components]] for modification:
 ```json
 "modify":
 {
