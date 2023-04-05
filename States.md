@@ -17,7 +17,7 @@ States can be thought of as a combination of **logic** <sup>(event-triggers, thr
 
 States are inherently self-contained, although side effects from entering a state may be exposed by its implementation.
 
-For example, a state can opt to change a component in such a way that the modifications are [persistent between state changes](#Modify). Likewise, states also have the ability to alter [[global variables|EntityScript#variables]] that in turn may impact the behavior of other states and routines. Developers utilizing states should take into consideration the possible side effects of a state before switching to it.
+For example, a state can opt to change a component in such a way that the modifications are persistent [between state changes](#Modify). Likewise, states also have the ability to alter [[global variables|EntityScript#variables]] that in turn may impact the behavior of other states and routines. Developers utilizing states should take into consideration the possible side effects of a state before switching to it.
 
 With that said, the concept behind a state is to be able to switch to it in order to **_conditionally change the behavior of an entity_**. This does have the implication that the state will behave consistently, although _this may not always be the case in practice_.
 
