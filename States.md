@@ -74,8 +74,8 @@ _Alternative keys allowed: `local`, `local_storage`, `isolated`_
 
 ### Copy
 
-_Alternative keys allowed: `local_copy`
+_Alternative keys allowed: `local_copy`_
 
 ### Clone
 
-_Alternative keys allowed: `init_copy`, `local_modify`, "copy_once"
+_Alternative keys allowed: `init_copy`, `local_modify`, `copy_once`_
