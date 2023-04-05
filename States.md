@@ -23,7 +23,7 @@ With that said, the concept behind a state is to be able to switch to it in orde
 
 ## Imports
 
-## Merge
+## Merge Operations
 
 ## Threads
 
