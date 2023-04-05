@@ -248,7 +248,9 @@ If specified, this field must contain a **string** value representing a path to 
 "model": "path/to/my_model.xyz"
 ```
 
-This _resource_ path is similar to _import_ paths as it takes into account the active directory of the archetype file. For more details, please view the **[paths](#Paths)** section above.
+This _resource_ path is similar to _import_ paths as it takes into account the active directory of the archetype file.
+
+For more details, please view the **[paths](#Paths)** section above.
 
 ### Default State
 As noted in the [states](#States) section, the `default_state` field may be used to specify a **string** value containing the name of a state the entity will immediately activate upon creation:
