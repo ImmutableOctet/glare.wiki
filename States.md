@@ -36,7 +36,7 @@ States allow for delayed activation through the top-level `delay` field. If spec
 ```json
 "delay": "10"
 ```
-<sup>Delays transitioning to this state for 10 seconds.</sup>
+<sup>Delays completion of a transition to this state for 10 seconds.</sup>
 
 _Alternative keys allowed: `timer`, `wait`_
 
