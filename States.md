@@ -50,6 +50,10 @@ States provide several features that allow the developer to manipulate an entity
 
 ### Modify
 
+Mutates an entity in a way that persists regardless of the active state.
+
+<sup>i.e. modifies components without preserving their previous member-values.</sup>
+
 _Alternative keys allowed: `persist`, `share`, `shared`, `=`_
 
 ### Add
