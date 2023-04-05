@@ -116,7 +116,20 @@ This feature can be invoked using the state's top-level `modify` field, which us
 }
 ```
 
-<sup>Modifies components without preserving their previous member-values.</sup>
+<sup>Modifies components without guaranteeing preservation of previous member-values.</sup>
+
+Please take note that since this is a component mutation, any _unmodified_ data members are left as-is. In the above example, this doesn't mean much, since we're updating the whole `NameComponent`, but if we were to modify a _specific member_ of a component, like so:
+```json
+"modify":
+{
+	"ModelComponent":
+	{
+		"casts_shadow": false
+	}
+}
+```
+
+...then no other field would be affected.
 
 _Alternative keys allowed: `persist`, `share`, `shared`, `=`_
 
@@ -124,7 +137,23 @@ _Alternative keys allowed: `persist`, `share`, `shared`, `=`_
 
 Adds one or more components to an entity for the duration of the state. The added components are **implicitly removed** upon state-change.
 
-<sup>NOTE: If the entity had these components _prior_ to this **add** operation, the components will still be removed upon state-change.</sup>
+<sup>NOTE: If the entity had these components _prior_ to this **add** operation, the components will **still be implicitly removed** upon state-change.</sup>
+
+This feature can be invoked using the state's top-level `add` field, which uses [[standard component syntax|Archetypes#components]] for modification:
+```json
+"add": "GravityComponent"
+```
+```json
+"add":
+{
+	"GravityComponent":
+	{
+		"intensity": 0.25
+	}
+}
+```
+
+Please note that since this is a component mutation, any _unmodified_ data members are left **as-is**. So in the case of an existing `GravityComponent` in the above example, no modification will take place. However, the _decaying_ behavior of `add` **does** take place, meaning that even though we didn't modify the members of `GravityComponent`, it will still be removed at the end of the state's lifetime. Additionally, if `GravityComponent` did not previously exist in the above example, it would be default initialized.
 
 _Alternative keys allowed: `+`_
 
