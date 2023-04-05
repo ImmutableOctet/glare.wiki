@@ -45,7 +45,7 @@ An entity is considered partially instantiated prior to attachment of its _envir
 
 ### Paths
 
-Paths are used by archetypes in several places, primarily by **[imports](#Imports)** and _external resources_.
+Paths are used by archetypes in several places, primarily by **[imports](#Imports)** and **[external resources](#model)**.
 
 _Paths are relative, taking into account several working directories established by the instantiating environment. These working directories are, in order of priority:_
 
