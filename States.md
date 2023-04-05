@@ -118,7 +118,9 @@ This feature can be invoked using the state's top-level `modify` field, which us
 
 <sup>Modifies components without guaranteeing preservation of previous member-values.</sup>
 
-Please take note that since this is a component mutation, any _unmodified_ data members are _left as-is_. In the above example, this doesn't mean much, since we're updating the whole `NameComponent`, but if we were to modify a _specific member_ of a component, like so:
+Please take note that since this is a component mutation, any _unmodified_ data members are _left as-is_.
+
+In the above example, this doesn't mean much, since we're updating the whole `NameComponent`, but if we were to modify a _specific member_ of a component, like so:
 ```json
 "modify":
 {
