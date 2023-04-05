@@ -246,4 +246,20 @@ A cloned component has similar properties to **local** and **copy** in that its 
 
 <sup>**Local** components have similar isolative properties, but may include modifications that overwrite existing component-state.</sup>
 
+This feature can be invoked using the state's top-level `clone` field, which uses [[standard component syntax|Archetypes#components]] for _modification_:
+```json
+"clone":
+{
+	"TransformComponent": {},
+	
+	"CameraComponent":
+	{
+		"far_plane": 400
+	}
+}
+```
+```json
+"clone": ["AnimationComponent"]
+```
+
 _Alternative keys allowed: `init_copy`, `local_modify`, `copy_once`_
