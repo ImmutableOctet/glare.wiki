@@ -9,7 +9,7 @@
 
 A state is a configuration of an entity that can be activated on demand.
 
-States can be thought of as a combination of **logic** <sup>(event-triggers, threads, etc.)</sup> and **data** <sup>(components, variables, etc.)</sup>.
+States can be thought of as a combination of **logic** <sup>(event-triggers, threads)</sup> and **data** <sup>(components, variables)</sup>.
 
 States are inherently self-contained, although side effects from entering a state may be exposed by its implementation.
 
