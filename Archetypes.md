@@ -24,7 +24,7 @@ That is, a document declaring
 
 A good way to view archetypes is; a means of describing a particular piece of data or logic that can be attached to an entity _arbitrarily_.
 
-Archetypes are generally considered _standalone structural elements_ that can be extended and freely reconfigured by the user, however, they can also be utilized to provide concrete behaviors, such as [**states**](#states), or as a side-effect of attaching a [**component**](#components).
+Archetypes are generally considered _standalone structural elements_ that can be extended and freely reconfigured by a developer, however, they can also be utilized to provide concrete behaviors, such as [**states**](#states), or as a side-effect of attaching a [**component**](#components).
 
 ## Composition
 
