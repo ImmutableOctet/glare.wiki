@@ -139,7 +139,7 @@ _Alternative keys allowed: `persist`, `share`, `shared`, `=`_
 
 ### Add
 
-Adds one or more components to an entity for the duration of the state. The added components are **implicitly removed** upon state-change.
+**Adds** one or more components to an entity for the duration of the state. The added components are **implicitly removed** upon state-change.
 
 <sup>NOTE: If the entity had these components _prior_ to this **add** operation, the components will **still be implicitly removed** upon state-change.</sup>
 
@@ -167,7 +167,7 @@ _Alternative keys allowed: `+`_
 
 ### Remove
 
-Removes a component from an entity during the activation of the state. The removed component **will not** be implicitly restored upon state-change.
+**Removes** a component from an entity during the activation of the state. The removed component **will not** be implicitly restored upon state-change.
 
 This feature can be invoked using the state's top-level `remove` field. Unlike `add`, this does not take advantage of standard component syntax, instead opting for components names as input.
 
@@ -187,15 +187,21 @@ _Alternative keys allowed: `-`_
 
 ### Include
 
+...
+
 _Alternative keys allowed: `store`, `storage`, `temp`, `temporary`, `#`_
 
 ### Exclude
 
+...
+
 _Alternative keys allowed: `frozen`, `freeze`, `%`, `^`_
 
-### Isolate
+### Local
 
-_Alternative keys allowed: `local`, `local_storage`, `isolated`_
+Defines **local** component instances to be encapsulated by the **state**.
+
+_Alternative keys allowed: `local_storage`, `isolated`, `isolated`_
 
 ### Copy
 
