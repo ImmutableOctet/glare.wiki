@@ -69,7 +69,7 @@ _In the case of an **array**, the contents will be enumerated, merging each **st
 ]
 ```
 
-<sup>Merge operations differ from state **[imports](#Imports)**, by allowing the combination of multiple state definitions into one activatable state.</sup>
+<sup>**Merge operations** differ from state **[imports](#Imports)**, by allowing the combination of multiple state definitions into one activatable state.</sup>
 
 _Alternative keys allowed: `merge_state`, `merge_states`, `using`_
 
