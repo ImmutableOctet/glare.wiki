@@ -4,6 +4,7 @@
 * [Summary](#Summary)
 * [Threads](#Threads)
 * [Rules & Triggers](#Rules--Triggers)
+* [Component Manipulation](#Component-Manipulation)
 
 ## Summary
 
