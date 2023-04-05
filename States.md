@@ -104,99 +104,6 @@ _Alternative keys allowed: `timer`, `wait`_
 
 States provide several features that allow the developer to manipulate an entity's state through the configuration of its components.
 
-### Modify
-
-Mutates an entity in a way that persists indefinitely, regardless of the active state.
-
-This feature can be invoked using the state's top-level `modify` field, which uses [[standard component syntax|Archetypes#components]] for modification:
-```json
-"modify":
-{
-	"NameComponent": "New Entity Name"
-}
-```
-
-<sup>Modifies components without guaranteeing preservation of previous member-values.</sup>
-
-Please take note that since this is a component mutation, any _unmodified_ data members are _left as-is_.
-
-In the above example, this doesn't mean much, since we're updating the whole `NameComponent`, but if we were to modify a _specific member_ of a component, like so:
-```json
-"modify":
-{
-	"ModelComponent":
-	{
-		"casts_shadow": false
-	}
-}
-```
-
-...then no other field would be affected.
-
-As noted above, these changes will persist, even after the state's lifetime.
-
-_Alternative keys allowed: `persist`, `share`, `shared`, `=`_
-
-### Add
-
-**Adds** one or more components to an entity for the duration of the state. The added components are **implicitly removed** upon state-change.
-
-<sup>NOTE: If the entity had these components _prior_ to this **add** operation, the components will **still be implicitly removed** upon state-change.</sup>
-
-This feature can be invoked using the state's top-level `add` field, which uses [[standard component syntax|Archetypes#components]] for modification:
-```json
-"add": "GravityComponent"
-```
-```json
-"add":
-{
-	"GravityComponent":
-	{
-		"intensity": 0.25
-	}
-}
-```
-
-Please note that since this is a component mutation, any _unmodified_ data members are left **as-is**.
-
-This means that in the case of an existing `GravityComponent`, such as in the first example, no modification will take place. However, the _decaying_ behavior of `add` **does** take place, meaning that even though we didn't modify the members of `GravityComponent`, it will still be removed at the end of the state's lifetime.
-
-Additionally, if `GravityComponent` did not previously exist in these examples, it would be (default) initialized, then modified if applicable.
-
-_Alternative keys allowed: `+`_
-
-### Remove
-
-**Removes** a component from an entity during the activation of the state. The removed component **will not** be implicitly restored upon state-change.
-
-This feature can be invoked using the state's top-level `remove` field. Unlike `add`, this does not take advantage of standard component syntax, instead opting for components names as input.
-
-_These component names can be provided as either a **string**:_
-```json
-"remove": "ModelComponent"
-```
-
-_...or as an **array** of strings:_
-```json
-"remove": ["ModelComponent", "GravityComponent"]
-```
-
-As noted above, the removed components are **dropped completely**, regardless of any further transitions to another state.
-
-_Alternative keys allowed: `-`_
-
-### Include
-
-...
-
-_Alternative keys allowed: `store`, `storage`, `temp`, `temporary`, `#`_
-
-### Exclude
-
-...
-
-_Alternative keys allowed: `frozen`, `freeze`, `%`, `^`_
-
 ### Local
 
 Defines **local** component instances to be encapsulated by the **state**.
@@ -263,3 +170,96 @@ This feature can be invoked using the state's top-level `clone` field, which use
 ```
 
 _Alternative keys allowed: `init_copy`, `local_modify`, `copy_once`_
+
+### Add
+
+**Adds** one or more components to an entity for the duration of the state. The added components are **implicitly removed** upon state-change.
+
+<sup>NOTE: If the entity had these components _prior_ to this **add** operation, the components will **still be implicitly removed** upon state-change.</sup>
+
+This feature can be invoked using the state's top-level `add` field, which uses [[standard component syntax|Archetypes#components]] for modification:
+```json
+"add": "GravityComponent"
+```
+```json
+"add":
+{
+	"GravityComponent":
+	{
+		"intensity": 0.25
+	}
+}
+```
+
+Please note that since this is a component mutation, any _unmodified_ data members are left **as-is**.
+
+This means that in the case of an existing `GravityComponent`, such as in the first example, no modification will take place. However, the _decaying_ behavior of `add` **does** take place, meaning that even though we didn't modify the members of `GravityComponent`, it will still be removed at the end of the state's lifetime.
+
+Additionally, if `GravityComponent` did not previously exist in these examples, it would be (default) initialized, then modified if applicable.
+
+_Alternative keys allowed: `+`_
+
+### Remove
+
+**Removes** a component from an entity during the activation of the state. The removed component **will not** be implicitly restored upon state-change.
+
+This feature can be invoked using the state's top-level `remove` field. Unlike `add`, this does not take advantage of standard component syntax, instead opting for components names as input.
+
+_These component names can be provided as either a **string**:_
+```json
+"remove": "ModelComponent"
+```
+
+_...or as an **array** of strings:_
+```json
+"remove": ["ModelComponent", "GravityComponent"]
+```
+
+As noted above, the removed components are **dropped completely**, regardless of any further transitions to another state.
+
+_Alternative keys allowed: `-`_
+
+### Modify
+
+Mutates an entity in a way that persists indefinitely, regardless of the active state.
+
+This feature can be invoked using the state's top-level `modify` field, which uses [[standard component syntax|Archetypes#components]] for modification:
+```json
+"modify":
+{
+	"NameComponent": "New Entity Name"
+}
+```
+
+<sup>Modifies components without guaranteeing preservation of previous member-values.</sup>
+
+Please take note that since this is a component mutation, any _unmodified_ data members are _left as-is_.
+
+In the above example, this doesn't mean much, since we're updating the whole `NameComponent`, but if we were to modify a _specific member_ of a component, like so:
+```json
+"modify":
+{
+	"ModelComponent":
+	{
+		"casts_shadow": false
+	}
+}
+```
+
+...then no other field would be affected.
+
+As noted above, these changes will persist, even after the state's lifetime.
+
+_Alternative keys allowed: `persist`, `share`, `shared`, `=`_
+
+### Include
+
+...
+
+_Alternative keys allowed: `store`, `storage`, `temp`, `temporary`, `#`_
+
+### Exclude
+
+...
+
+_Alternative keys allowed: `frozen`, `freeze`, `%`, `^`_
