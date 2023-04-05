@@ -237,4 +237,6 @@ _Alternative keys allowed: `local_copy`_
 
 ### Clone
 
+Creates a divergent (persistently stored) copy of one or more components at the time of _first state activation_.
+
 _Alternative keys allowed: `init_copy`, `local_modify`, `copy_once`_
