@@ -48,7 +48,7 @@ In the case of an **object**, the contents will be used in-line as the merging s
 }
 ```
 
-If the type is an **array**, the contents will be enumerated, merging each **string** or **object** element accordingly:
+In the case of an **array**, the contents will be enumerated, merging each **string** or **object** element accordingly:
 ```json
 "merge":
 [
