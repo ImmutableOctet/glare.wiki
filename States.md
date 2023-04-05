@@ -23,6 +23,14 @@ With that said, the concept behind a state is to be able to switch to it in orde
 
 ## Imports
 
+Imports allow for states to _transitively_ include other states into the final entity. These imported states are commonly referred to as 'sub-states', and may be seen as sub-operations to be performed under specific conditions.
+
+An import declaration may be performed using the top-level `import` field.
+
+This field behaves identically to an archetype's `states` field. For details on how to declare imports, [[click here|Archetypes#states]].
+
+_Alternative keys allowed: `imports`, `state`, `states`_
+
 ## Merge Operations
 
 A **merge** operation is a means of combining two or more **states** into one. This is similar to how archetypes are _composed_, as it allows for states themselves to be split into _composite_ elements, giving greater flexibility in construction.
@@ -62,6 +70,8 @@ _In the case of an **array**, the contents will be enumerated, merging each **st
 ```
 
 <sup>Merge operations differ from state **[imports](#Imports)**, by allowing the combination of multiple state definitions into one activatable state.</sup>
+
+_Alternative keys allowed: `merge_state`, `merge_states`, `using`_
 
 ## Threads
 
