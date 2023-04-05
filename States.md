@@ -55,12 +55,9 @@ _Alternative keys allowed: `timer`, `wait`_
 States provide several features that allow the developer to manipulate an entity's state through the configuration of its components.
 
 ### Modify
+<sup>Modifies components without preserving their previous member-values.</sup>
 
-Mutates an entity in a way that persists regardless of the active state.
-
-<sup>i.e. modifies components without preserving their previous member-values.</sup>
-
-This feature can be invoked using the state's top-level `modify` field, which uses [[standard component syntax|Archetypes#components]] for modification.
+Mutates an entity in a way that persists regardless of the active state. This feature can be invoked using the state's top-level `modify` field, which uses [[standard component syntax|Archetypes#components]] for modification.
 
 _Alternative keys allowed: `persist`, `share`, `shared`, `=`_
 
