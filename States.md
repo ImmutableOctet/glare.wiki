@@ -38,6 +38,8 @@ States allow for delayed activation through the top-level `delay` field. If spec
 ```
 <sup>Delays transitioning to this state for 10 seconds.</sup>
 
+_Alternative keys allowed: `timer`, `wait`_
+
 ## Rules & Triggers
 
 ...
