@@ -100,7 +100,9 @@ _Example using components as **top-level members** of an **archetype**:_
 		"radius": 1.5,
 		"height": 6.25
 	}
-}
+},
+
+"TransformComponent": {}
 ```
 
 The explicit `components` field may be an **array**, **object**, or **string**.
