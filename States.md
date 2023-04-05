@@ -3,6 +3,7 @@
 ## Table of Contents
 * [Summary](#Summary)
 * [Threads](#Threads)
+* [Delayed Activation](#Delayed-Activation)
 * [Rules & Triggers](#Rules--Triggers)
 * [Component Manipulation](#Component-Manipulation)
 
@@ -30,7 +31,7 @@ _Alternative keys allowed: `do`, `execute`_
 
 ## Delayed Activation
 
-States allow for delayed activation through the top-level `delay` field. If specified, all non-critical operations that would take place on state change/activation will be delayed.
+States allow for delayed activation through the top-level `delay` field. If specified, all non-critical operations that would take place on state-change will be delayed.
 
 ```json
 "delay": "10"
