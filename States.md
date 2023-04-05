@@ -157,7 +157,9 @@ This feature can be invoked using the state's top-level `add` field, which uses 
 }
 ```
 
-Please note that since this is a component mutation, any _unmodified_ data members are left **as-is**. So in the case of an existing `GravityComponent` in the first example, no modification will take place. However, the _decaying_ behavior of `add` **does** take place, meaning that even though we didn't modify the members of `GravityComponent`, it will still be removed at the end of the state's lifetime.
+Please note that since this is a component mutation, any _unmodified_ data members are left **as-is**.
+
+This means that in the case of an existing `GravityComponent`, such as in the first example, no modification will take place. However, the _decaying_ behavior of `add` **does** take place, meaning that even though we didn't modify the members of `GravityComponent`, it will still be removed at the end of the state's lifetime.
 
 Additionally, if `GravityComponent` did not previously exist in these examples, it would be (default) initialized, then modified if applicable.
 
