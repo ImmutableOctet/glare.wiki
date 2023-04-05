@@ -253,7 +253,7 @@ _Example:_
 This path is similar to `import` paths as it takes into account the active directory of the archetype file.
 
 ### Default State
-As noted in the [states](#States) section, the `default_state` field may be used to specify a **string** value containing the name of a state the entity will immediately activate upon creation.
+As noted in the [states](#States) section, the `default_state` field may be used to specify a **string** value containing the name of a state the entity will immediately activate upon creation:
 
 ```json
 "default_state": "player_common"
