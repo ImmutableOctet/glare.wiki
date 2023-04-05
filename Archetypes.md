@@ -226,7 +226,7 @@ _In the case of a **string**, the value is used as a path to a definition (**arc
 "children": "path/to/my_child"
 ```
 
-_If the `children` field is an **array**, each element will act as a path to a **child** entity, with each element instantiated in order of appearance:_
+_If the `children` field is an **array**, each element acts as a path to a **child** entity, instantiated in order of appearance:_
 ```json
 "children":
 [
