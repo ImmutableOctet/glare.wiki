@@ -27,7 +27,9 @@ With that said, the concept behind a state is to be able to switch to it in orde
 
 A **merge** operation is a means of combining two or more **states** into one. This is similar to how archetypes are _composed_, as it allows for states themselves to be split into _composite_ elements, giving greater flexibility in construction.
 
-A merge operation can be performed using the state's top-level `merge` field. The `merge` field can be either a **string**, **object**, or **array** value.
+A merge operation can be performed using the state's top-level `merge` field.
+
+The `merge` field can be either a **string**, **object**, or **array** value.
 
 In the case of a **string**, the value is used as a path to the state with which to merge:
 ```json
