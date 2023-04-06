@@ -236,7 +236,7 @@ _Alternative keys allowed: `+`_
 
 ### Remove
 
-**Removes** a component from an entity during the activation of the state. The removed component **will not** be implicitly restored upon state-change.
+**Removes** a component from an entity during the activation of the state. The removed component **will not** be implicitly restored upon state-change. For _temporary removal_ of a component, see **[exclude](#Exclude)**.
 
 This feature can be invoked using the state's top-level `remove` field. Unlike `add`, this does not take advantage of standard component syntax, instead opting for component names as input.
 
