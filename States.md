@@ -203,7 +203,7 @@ _Alternative keys allowed: `+`_
 
 **Removes** a component from an entity during the activation of the state. The removed component **will not** be implicitly restored upon state-change.
 
-This feature can be invoked using the state's top-level `remove` field. Unlike `add`, this does not take advantage of standard component syntax, instead opting for components names as input.
+This feature can be invoked using the state's top-level `remove` field. Unlike `add`, this does not take advantage of standard component syntax, instead opting for component names as input.
 
 _These component names can be provided as either a **string**:_
 ```json
