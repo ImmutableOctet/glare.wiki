@@ -258,7 +258,7 @@ Captures a component, tying its lifetime with subsequent activations of the stat
 
 An **include** operation works opposite to an **[exclude](#Exclude)** operation, in that rather than _freezing_ a component while the state is active, an **include** operation captures a component instance, effectively transferring its ownership to the **state**.
 
-<sup>Capture happens once, during the initial activation of the state.</sup>
+<sup>_Capture happens once, during the initial activation of the state._</sup>
 
 While the _included_ component is in use, any prior component instance is stored, similar to an **[exclude](#Exclude)** operation.
 
