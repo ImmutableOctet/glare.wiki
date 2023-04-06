@@ -205,7 +205,7 @@ _Alternative keys allowed: `+`_
 
 This feature can be invoked using the state's top-level `remove` field. Unlike `add`, this does not take advantage of standard component syntax, instead opting for component names as input.
 
-_These component names can be provided as either a **string**:_
+_These component names can be provided either as a **string**:_
 ```json
 "remove": "ModelComponent"
 ```
@@ -260,6 +260,21 @@ _Alternative keys allowed: `store`, `storage`, `temp`, `temporary`, `#`_
 
 ### Exclude
 
-...
+Similar to **[remove](#Remove)**, **exclude** allows for components to be _deactivated_ during the lifetime of a **state**.
+
+The way in which **exclude** differs however, is that rather than outright _detaching_ the component, **exclude** essentially freezes the existing component instance in a temporary store while the **state** is active, reinstating the component once the state deactivates.
+
+
+This feature can be invoked using the state's top-level `exclude` field. Similar to `remove`, this does not take advantage of standard component syntax, as no modification is performed. Instead, a list of component names is expected as input.
+
+_These component names can be provided either as a **string**:_
+```json
+"exclude": "GravityComponent"
+```
+
+_...or as an **array** of strings:_
+```json
+"exclude": ["GravityComponent", "VelocityComponent"]
+```
 
 _Alternative keys allowed: `frozen`, `freeze`, `%`, `^`_
