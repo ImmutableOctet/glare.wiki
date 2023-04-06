@@ -173,7 +173,7 @@ This feature can be invoked using the state's top-level `copy` field, which uses
 {
 	"PointLightComponent":
 	{
-		"linear": "0.005"
+		"linear": 0.005
 	}
 }
 ```
