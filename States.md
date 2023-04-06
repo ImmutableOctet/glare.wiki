@@ -260,7 +260,7 @@ An **include** operation works opposite to an **[exclude](#Exclude)** operation,
 
 While the _included_ component is in use, any prior component instance is stored, similar to an **[exclude](#Exclude)** operation.
 
-Please take note that since the nature of **include** is to capture an instance of a component, the entity will be left without the captured component once the state's execution ends.
+Please take note that since the nature of **include** is to capture an instance of a component, **the entity may be left without the (now captured) component once the state's execution ends**.
 
 <sup>Capture happens once, during the initial activation of the state.</sup>
 
