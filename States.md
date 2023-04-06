@@ -254,7 +254,14 @@ _Alternative keys allowed: `persist`, `share`, `shared`, `=`_
 
 ### Include
 
-...
+Captures a component, tying its lifetime with subsequent activations of the state.
+
+An **include** operation works opposite to an **[exclude](#Exclude)** operation, in that rather than _freezing_ a component while the state is active, an **include** operation captures a component instance, effectively transferring its ownership to the **state**. While the _included_ component is in use, any prior component instance is stored, similar to an **[exclude](#Exclude)** operation.
+
+Please take note that since the nature of **include** is to capture an instance of a component, the entity will be left without the captured component once the state's execution ends.
+
+<sup>Capture happens once, during the initial activation of the state.</sup>
+
 
 _Alternative keys allowed: `store`, `storage`, `temp`, `temporary`, `#`_
 
