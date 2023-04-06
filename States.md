@@ -286,7 +286,7 @@ _Alternative keys allowed: `store`, `storage`, `temp`, `temporary`, `#`_
 
 Similar to **[remove](#Remove)**, **exclude** allows for components to be _deactivated_ during the lifetime of a **state**.
 
-The way in which **exclude** differs however, is that rather than outright _detaching_ the component, **exclude** essentially freezes the existing component instance in a temporary store while the **state** is active, reinstating the component once the state deactivates.
+The way in which **exclude** differs however, is that rather than outright _detaching_ the component, **exclude** essentially freezes the existing component instance in a temporary store while the **state** is active, **reinstating the component once the state deactivates**.
 
 
 This feature can be invoked using the state's top-level `exclude` field.
