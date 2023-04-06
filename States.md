@@ -102,7 +102,7 @@ _Alternative keys allowed: `timer`, `wait`_
 
 ## Component Manipulation
 
-States provide several features that allow the developer to manipulate an entity's state through the configuration of its components.
+States provide several features that allow the developer to manipulate an entity through the configuration of its components.
 
 ### Modify
 
