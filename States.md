@@ -265,7 +265,9 @@ Similar to **[remove](#Remove)**, **exclude** allows for components to be _deact
 The way in which **exclude** differs however, is that rather than outright _detaching_ the component, **exclude** essentially freezes the existing component instance in a temporary store while the **state** is active, reinstating the component once the state deactivates.
 
 
-This feature can be invoked using the state's top-level `exclude` field. Similar to `remove`, this does not take advantage of standard component syntax, as no modification is performed. Instead, a list of component names is expected as input.
+This feature can be invoked using the state's top-level `exclude` field.
+
+Similar to `remove`, this does not take advantage of standard component syntax, as no modification is performed. Instead, a list of component names is expected as input.
 
 _These component names can be provided either as a **string**:_
 ```json
