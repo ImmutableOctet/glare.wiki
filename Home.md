@@ -1,4 +1,4 @@
-# Glare
+# Glare Engine
 
 Welcome to the Glare Engine wiki.
 
