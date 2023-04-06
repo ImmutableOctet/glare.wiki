@@ -162,6 +162,8 @@ Creates an isolated, state-local **copy** of one or more components. This functi
 
 The main benefit of **copy** over **local** is that **copy** allows the developer to adopt a snapshot of a component at the point of state activation, rather than supplying completely new values.
 
+<sup>_Copy operations happen **repeatedly**, on each activation of the state._</sup>
+
 This feature can be invoked using the state's top-level `copy` field, which uses [[standard component syntax|Archetypes#components]] for _modification_:
 ```json
 "copy": ["VelocityComponent"]
