@@ -1,5 +1,3 @@
-# Threads: JSON Declaration Syntax
-
 ## Summary
 
 Entity **[[threads|Threads]]** are supported by a number of constructs throughout the engine.
