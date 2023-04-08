@@ -1,5 +1,3 @@
-# Object Construction: Rules and Syntax
-
 ## Summary
 
 Glare Engine utilizes a set of generalized rules for processing and instantiating objects from serial data (e.g. JSON).
