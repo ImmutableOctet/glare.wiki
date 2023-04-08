@@ -2,7 +2,7 @@
 
 ## Summary
 
-**Entity threads** are supported by a number of constructs throughout the engine.
+Entity **[[threads|Threads]]** are supported by a number of constructs throughout the engine.
 
 Most notably, this includes features like **[[archetypes|Archetypes#Threads]]** and **[[states|States#Threads]]**.
 
