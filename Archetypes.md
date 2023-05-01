@@ -238,7 +238,7 @@ _If the `children` field is an **array**, each element acts as a path to a **chi
 ]
 ```
 
-If an entity has children, that entity will become _partially instantiated_ while its children are being created, only completing once every child is fully instantiated recursively. For more details, please view the [instantiation](#partial-instantiation) section.
+If an entity has children, that entity will become _partially instantiated_ while its children are being created, only completing once every child is fully instantiated, recursively. For more details, please view the [instantiation](#partial-instantiation) section.
 
 ## Other Attributes
 
