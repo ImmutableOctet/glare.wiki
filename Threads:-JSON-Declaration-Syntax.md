@@ -47,6 +47,8 @@ _If the `threads` field is a **string**, the value is used directly as the [cont
 "threads": "path/to/some_thread"
 ```
 
+When a string/path is used to load a thread, that thread's filename (excluding its extension) is adopted as its name.
+
 ## Thread Content
 
 A thread's content may be supplied as either an **[array](#array-syntax)**, **[string](#string-syntax)**, or **[object](#object-syntax)**.
